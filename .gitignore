@@ -1,20 +1,15 @@
 # Dependencies
 node_modules/
 
-# Next.js
-.next/
-out/
+# Build output
+dist/
+dist-ssr/
 
-# Testing & Coverage
-coverage/
-playwright-report/
-test-results/
+# Environment variables
+.env
+.env.local
+.env.*.local
 
-# Misc
+# OS & Logs
 .DS_Store
 *.log
-.env*.local
-next-env.d.ts
-
-# Local city bitmap images
-city-images/

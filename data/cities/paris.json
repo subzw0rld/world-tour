@@ -2,82 +2,103 @@
   "id": "paris",
   "name": "Paris",
   "country": "France",
-  "description": "Explore the City of Light from above, discovering world-famous monuments and historic architecture.",
-  "thumbnailUrl": "/images/cities/paris-thumb.webp",
-  "geo": {
-    "timezone": "Europe/Paris",
-    "lat": 48.8584,
-    "lng": 2.2945,
-    "radiusKm": 2.0
-  },
-  "model": {
-    "url": "/models/paris/scene.spz",
-    "fileSizeMB": 0.12,
-    "dracoCompressed": false
-  },
-  "droneConfig": {
-    "spawnPosition": [0, 45, 80],
-    "lookAt": [0, 10, 0],
-    "moveSpeed": 25,
-    "bounds": {
-      "minX": -150,
-      "maxX": 150,
-      "minZ": -150,
-      "maxZ": 150
-    }
-  },
-  "loadingTrivia": [
-    "Did you know? The Eiffel Tower grows up to 15 cm taller during hot summer days!",
-    "Paris has over 30,000 trees planted along its streets and parks."
+  "featuredLandmarkId": "eiffel-tower",
+  "lat": 48.8584,
+  "lon": 2.2945,
+  "altitude": 35,
+  "tourDurationSec": 75,
+  "cameraPath": [
+    [0, 260, 520],
+    [480, 240, 120],
+    [1850, 320, -280],
+    [3500, 260, -140],
+    [2900, 340, -1200],
+    [320, 300, -2100],
+    [-460, 250, -900],
+    [-440, 230, 320]
+  ],
+  "lookAtPath": [
+    [0, 140, 0],
+    [0, 160, 0],
+    [2200, 120, -200],
+    [3160, 80, -245],
+    [2400, 110, -450],
+    [37, 80, -1710],
+    [-60, 120, -600],
+    [0, 130, 0]
   ],
   "landmarks": [
     {
       "id": "eiffel-tower",
       "name": "Eiffel Tower",
       "category": "Monument",
-      "meshName": "Landmark_EiffelTower",
-      "position": [0, 35, 0],
-      "triggerRadius": 60,
-      "shortSummary": "An iconic iron lattice tower built for the 1889 World's Fair.",
-      "detailedDescription": "Designed by Gustave Eiffel, this 330-meter-tall tower was once the tallest man-made structure in the world. Today, it welcomes millions of visitors every year.",
-      "funFacts": [
-        "It takes 60 tons of paint every 7 years to keep it from rusting.",
-        "There are 1,665 steps to reach the very top."
-      ],
       "yearBuilt": 1889,
-      "imageUrl": "/images/landmarks/eiffel-tower.webp"
+      "heightMeters": 330,
+      "lat": 48.8584,
+      "lon": 2.2945,
+      "altitude": 35,
+      "orbitRadius": 480,
+      "orbitAltitude": 250,
+      "lookAtHeight": 145,
+      "summary": "Gustave Eiffel's wrought-iron lattice tower rising above the Champ de Mars, built as the centerpiece of the 1889 World's Fair.",
+      "funFacts": [
+        "Thermal expansion makes the tower up to 15 cm taller on hot summer days.",
+        "Repainted every 7 years using roughly 60 tons of protective paint."
+      ]
     },
     {
       "id": "louvre-museum",
       "name": "Louvre Museum",
       "category": "Museum",
-      "meshName": "Landmark_Louvre",
-      "position": [65, 18, -40],
-      "triggerRadius": 55,
-      "shortSummary": "The world's largest art museum, famous for its glass pyramid entrance.",
-      "detailedDescription": "Originally built as a medieval fortress and royal palace, the Louvre now houses thousands of historic artworks, including the Mona Lisa.",
-      "funFacts": [
-        "The glass pyramid at the entrance is made of 673 panes of glass.",
-        "If you spent 30 seconds at every artwork, it would take over 100 days to see them all!"
-      ],
       "yearBuilt": 1793,
-      "imageUrl": "/images/landmarks/louvre-museum.webp"
+      "heightMeters": 21,
+      "lat": 48.8606,
+      "lon": 2.3376,
+      "altitude": 35,
+      "orbitRadius": 420,
+      "orbitAltitude": 210,
+      "lookAtHeight": 45,
+      "summary": "Historic royal palace on the Right Bank of the Seine, now the world's most visited art museum framed by I. M. Pei's glass pyramid.",
+      "funFacts": [
+        "The central glass pyramid is composed of 673 diamond and triangular glass panes.",
+        "Originally constructed as a medieval fortress in the late 12th century."
+      ]
     },
     {
       "id": "arc-de-triomphe",
       "name": "Arc de Triomphe",
-      "category": "Historic",
-      "meshName": "Landmark_ArcDeTriomphe",
-      "position": [-70, 25, -55],
-      "triggerRadius": 50,
-      "shortSummary": "A grand stone arch standing at the center of twelve radiating avenues.",
-      "detailedDescription": "Standing 50 meters tall at the western end of the Champs-Élysées, the Arc de Triomphe honors those who fought and served for France.",
-      "funFacts": [
-        "Twelve major avenues meet around the arch like spokes on a giant wheel.",
-        "It took 30 years to finish building the arch."
-      ],
+      "category": "Historic Arch",
       "yearBuilt": 1836,
-      "imageUrl": "/images/landmarks/arc-de-triomphe.webp"
+      "heightMeters": 50,
+      "lat": 48.8738,
+      "lon": 2.2950,
+      "altitude": 55,
+      "orbitRadius": 360,
+      "orbitAltitude": 185,
+      "lookAtHeight": 45,
+      "summary": "Monumental neoclassical triumphal arch crowning Place Charles de Gaulle at the western terminus of the Champs-Élysées.",
+      "funFacts": [
+        "Twelve grand avenues radiate outward from the plaza like spokes on a wheel.",
+        "Houses the Tomb of the Unknown Soldier beneath its central vault."
+      ]
+    },
+    {
+      "id": "notre-dame",
+      "name": "Notre-Dame Cathedral",
+      "category": "Cathedral",
+      "yearBuilt": 1345,
+      "heightMeters": 96,
+      "lat": 48.8530,
+      "lon": 2.3499,
+      "altitude": 35,
+      "orbitRadius": 380,
+      "orbitAltitude": 195,
+      "lookAtHeight": 55,
+      "summary": "Iconic French Gothic cathedral on Île de la Cité, celebrated for its twin bell towers, flying buttresses, and rose windows.",
+      "funFacts": [
+        "Point Zéro in front of the cathedral marks the official distance origin for all French highways.",
+        "Reopened in December 2024 following a landmark five-year restoration."
+      ]
     }
   ]
 }

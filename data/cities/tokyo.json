@@ -1,0 +1,102 @@
+{
+  "id": "tokyo",
+  "name": "Tokyo",
+  "country": "Japan",
+  "featuredLandmarkId": "tokyo-tower",
+  "lat": 35.6586,
+  "lon": 139.7454,
+  "altitude": 25,
+  "tourDurationSec": 70,
+  "cameraPath": [
+    [0, 290, 560],
+    [540, 280, 140],
+    [480, 320, -1400],
+    [600, 310, -2900],
+    [-460, 290, -2200],
+    [-540, 270, -320],
+    [-440, 260, 420]
+  ],
+  "lookAtPath": [
+    [0, 155, 0],
+    [0, 160, 0],
+    [350, 110, -1500],
+    [660, 75, -2950],
+    [100, 110, -1600],
+    [0, 150, 0],
+    [0, 150, 0]
+  ],
+  "landmarks": [
+    {
+      "id": "tokyo-tower",
+      "name": "Tokyo Tower",
+      "category": "Communications Tower",
+      "yearBuilt": 1958,
+      "heightMeters": 333,
+      "lat": 35.6586,
+      "lon": 139.7454,
+      "altitude": 25,
+      "orbitRadius": 500,
+      "orbitAltitude": 270,
+      "lookAtHeight": 155,
+      "summary": "Lattice communications and observation tower in Shiba-koen painted international orange and white for aviation safety.",
+      "funFacts": [
+        "At 332.9 meters, it stands slightly taller than the Eiffel Tower while weighing half as much.",
+        "Takes 28,000 liters of paint and roughly one year to repaint every five years."
+      ]
+    },
+    {
+      "id": "tokyo-skytree",
+      "name": "Tokyo Skytree",
+      "category": "Broadcast Tower",
+      "yearBuilt": 2012,
+      "heightMeters": 634,
+      "lat": 35.7101,
+      "lon": 139.8107,
+      "altitude": 10,
+      "orbitRadius": 650,
+      "orbitAltitude": 420,
+      "lookAtHeight": 310,
+      "summary": "World's tallest freestanding tower in Sumida, blending neo-futuristic steel latticework with traditional Japanese pagoda earthquake damping.",
+      "funFacts": [
+        "Its 634-meter height spells 'Mu-sa-shi' in traditional Japanese wordplay, the historic region name.",
+        "A central concrete core absorbs seismic energy independently of the outer steel truss."
+      ]
+    },
+    {
+      "id": "shibuya-crossing",
+      "name": "Shibuya Crossing",
+      "category": "Urban Landmark",
+      "yearBuilt": 1973,
+      "heightMeters": 80,
+      "lat": 35.6595,
+      "lon": 139.7004,
+      "altitude": 20,
+      "orbitRadius": 420,
+      "orbitAltitude": 210,
+      "lookAtHeight": 55,
+      "summary": "World-famous multi-directional scramble intersection surrounded by towering video billboards and Shibuya's commercial skyline.",
+      "funFacts": [
+        "Up to 3,000 pedestrians cross simultaneously during peak evening green lights.",
+        "Framed by Shibuya Sky's 229-meter open-air rooftop observatory."
+      ]
+    },
+    {
+      "id": "imperial-palace",
+      "name": "Tokyo Imperial Palace",
+      "category": "Historic Palace",
+      "yearBuilt": 1888,
+      "heightMeters": 35,
+      "lat": 35.6852,
+      "lon": 139.7528,
+      "altitude": 20,
+      "orbitRadius": 620,
+      "orbitAltitude": 270,
+      "lookAtHeight": 45,
+      "summary": "Primary residence of the Emperor of Japan, set within massive stone walls and moats on the historic grounds of Edo Castle.",
+      "funFacts": [
+        "Covers 1.15 square kilometers of gardens, moats, and Edo-period stone fortifications.",
+        "Surrounded directly by the modern glass skyscrapers of Marunouchi."
+      ]
+    }
+  ]
+}

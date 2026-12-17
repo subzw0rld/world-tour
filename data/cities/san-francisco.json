@@ -1,0 +1,100 @@
+{
+  "id": "san-francisco",
+  "name": "San Francisco",
+  "country": "United States",
+  "featuredLandmarkId": "golden-gate-bridge",
+  "lat": 37.8199,
+  "lon": -122.4783,
+  "altitude": 65,
+  "tourDurationSec": 70,
+  "cameraPath": [
+    [620, 290, 520],
+    [760, 270, -480],
+    [120, 320, -960],
+    [-640, 310, -420],
+    [-680, 280, 480],
+    [-80, 260, 820]
+  ],
+  "lookAtPath": [
+    [0, 120, 0],
+    [0, 130, -180],
+    [0, 125, -260],
+    [0, 120, -60],
+    [0, 115, 160],
+    [0, 120, 80]
+  ],
+  "landmarks": [
+    {
+      "id": "golden-gate-bridge",
+      "name": "Golden Gate Bridge",
+      "category": "Suspension Bridge",
+      "yearBuilt": 1937,
+      "heightMeters": 227,
+      "lat": 37.8199,
+      "lon": -122.4783,
+      "altitude": 65,
+      "orbitRadius": 680,
+      "orbitAltitude": 280,
+      "lookAtHeight": 120,
+      "summary": "Art Deco suspension bridge spanning the Golden Gate strait in signature International Orange between San Francisco and Marin County.",
+      "funFacts": [
+        "Its two main cables contain 27,572 individual steel wires each—80,000 miles of wire in total.",
+        "The signature International Orange color was chosen to stand out through coastal fog."
+      ]
+    },
+    {
+      "id": "transamerica-pyramid",
+      "name": "Transamerica Pyramid",
+      "category": "Skyscraper",
+      "yearBuilt": 1972,
+      "heightMeters": 260,
+      "lat": 37.7952,
+      "lon": -122.4028,
+      "altitude": 15,
+      "orbitRadius": 480,
+      "orbitAltitude": 290,
+      "lookAtHeight": 140,
+      "summary": "Distinctive 48-story tapered pyramid skyscraper anchoring San Francisco's Financial District skyline.",
+      "funFacts": [
+        "Its tapered silhouette was engineered to preserve natural sunlight on the streets below.",
+        "Clad in crushed quartz aggregate panels that give the facade its bright white sheen."
+      ]
+    },
+    {
+      "id": "alcatraz-island",
+      "name": "Alcatraz Island",
+      "category": "Historic Island",
+      "yearBuilt": 1934,
+      "heightMeters": 41,
+      "lat": 37.8270,
+      "lon": -122.4230,
+      "altitude": 10,
+      "orbitRadius": 460,
+      "orbitAltitude": 210,
+      "lookAtHeight": 45,
+      "summary": "Rocky island in San Francisco Bay home to the historic lighthouse, military fort, and former maximum-security federal penitentiary.",
+      "funFacts": [
+        "Hosted the first operational lighthouse on the U.S. West Coast in 1854.",
+        "Now part of the Golden Gate National Recreation Area and a major seabird sanctuary."
+      ]
+    },
+    {
+      "id": "salesforce-tower",
+      "name": "Salesforce Tower",
+      "category": "Supertall Skyscraper",
+      "yearBuilt": 2018,
+      "heightMeters": 326,
+      "lat": 37.7897,
+      "lon": -122.3969,
+      "altitude": 15,
+      "orbitRadius": 540,
+      "orbitAltitude": 330,
+      "lookAtHeight": 180,
+      "summary": "San Francisco's tallest skyscraper, rising 61 stories in a gently tapering obelisk crowned by a nine-story LED art installation.",
+      "funFacts": [
+        "Features an integrated water-recycling system that reclaims up to 30,000 gallons per day.",
+        "Anchored to bedrock 95 meters below street level with 42 concrete load-bearing piles."
+      ]
+    }
+  ]
+}

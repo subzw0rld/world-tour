@@ -1,0 +1,102 @@
+{
+  "id": "new-york",
+  "name": "New York",
+  "country": "United States",
+  "featuredLandmarkId": "empire-state-building",
+  "lat": 40.7484,
+  "lon": -73.9857,
+  "altitude": 15,
+  "tourDurationSec": 75,
+  "cameraPath": [
+    [0, 360, 650],
+    [620, 340, 120],
+    [450, 380, -1800],
+    [1400, 340, -3400],
+    [-400, 360, -2400],
+    [-700, 350, -300],
+    [-600, 330, 520]
+  ],
+  "lookAtPath": [
+    [0, 210, 0],
+    [0, 220, 0],
+    [400, 180, -1600],
+    [1700, 90, -3800],
+    [300, 160, -1800],
+    [0, 210, 0],
+    [0, 200, 0]
+  ],
+  "landmarks": [
+    {
+      "id": "empire-state-building",
+      "name": "Empire State Building",
+      "category": "Art Deco Skyscraper",
+      "yearBuilt": 1931,
+      "heightMeters": 443,
+      "lat": 40.7484,
+      "lon": -73.9857,
+      "altitude": 15,
+      "orbitRadius": 560,
+      "orbitAltitude": 340,
+      "lookAtHeight": 215,
+      "summary": "102-story Midtown Manhattan Art Deco icon that held the title of world's tallest building for nearly four decades.",
+      "funFacts": [
+        "Constructed in just 410 days at a pace of roughly 4.5 stories per week.",
+        "Its limestone spire was originally conceived as a mooring mast for dirigibles."
+      ]
+    },
+    {
+      "id": "one-world-trade-center",
+      "name": "One World Trade Center",
+      "category": "Supertall Skyscraper",
+      "yearBuilt": 2014,
+      "heightMeters": 541,
+      "lat": 40.7127,
+      "lon": -74.0134,
+      "altitude": 10,
+      "orbitRadius": 620,
+      "orbitAltitude": 390,
+      "lookAtHeight": 260,
+      "summary": "Tallest skyscraper in the Western Hemisphere, rising 1,776 feet in Lower Manhattan with chamfered glass facades.",
+      "funFacts": [
+        "Its 1,776-foot architectural height commemorates the year the U.S. Declaration of Independence was signed.",
+        "Eight alternating isosceles triangles form a perfect octagon at the tower's midpoint."
+      ]
+    },
+    {
+      "id": "statue-of-liberty",
+      "name": "Statue of Liberty",
+      "category": "Monument",
+      "yearBuilt": 1886,
+      "heightMeters": 93,
+      "lat": 40.6892,
+      "lon": -74.0445,
+      "altitude": 5,
+      "orbitRadius": 360,
+      "orbitAltitude": 165,
+      "lookAtHeight": 55,
+      "summary": "Colossal neoclassical copper sculpture standing on Liberty Island in New York Harbor, gifted by France to the United States.",
+      "funFacts": [
+        "Its internal iron armature was engineered by Gustave Eiffel.",
+        "Natural oxidation turned the copper skin from reddish-brown to patina green over 20 years."
+      ]
+    },
+    {
+      "id": "central-park",
+      "name": "Central Park",
+      "category": "Urban Park",
+      "yearBuilt": 1858,
+      "heightMeters": 40,
+      "lat": 40.7829,
+      "lon": -73.9654,
+      "altitude": 25,
+      "orbitRadius": 720,
+      "orbitAltitude": 340,
+      "lookAtHeight": 45,
+      "summary": "843-acre landscaped urban oasis in the center of Manhattan featuring meadows, lakes, bridges, and skyline views.",
+      "funFacts": [
+        "Spans 4 km north-to-south and contains over 18,000 trees and 36 bridges.",
+        "Designed by Frederick Law Olmsted and Calvert Vaux under the Greensward Plan."
+      ]
+    }
+  ]
+}

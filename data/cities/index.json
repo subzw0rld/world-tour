@@ -1,0 +1,37 @@
+{
+  "count": 4,
+  "cities": [
+    {
+      "id": "new-york",
+      "name": "New York",
+      "country": "United States",
+      "featuredLandmarkId": "empire-state-building",
+      "landmarkCount": 4,
+      "file": "/data/cities/new-york.json"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "country": "France",
+      "featuredLandmarkId": "eiffel-tower",
+      "landmarkCount": 4,
+      "file": "/data/cities/paris.json"
+    },
+    {
+      "id": "san-francisco",
+      "name": "San Francisco",
+      "country": "United States",
+      "featuredLandmarkId": "golden-gate-bridge",
+      "landmarkCount": 4,
+      "file": "/data/cities/san-francisco.json"
+    },
+    {
+      "id": "tokyo",
+      "name": "Tokyo",
+      "country": "Japan",
+      "featuredLandmarkId": "tokyo-tower",
+      "landmarkCount": 4,
+      "file": "/data/cities/tokyo.json"
+    }
+  ]
+}

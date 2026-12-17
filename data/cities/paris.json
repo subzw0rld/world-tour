@@ -1,0 +1,83 @@
+{
+  "id": "paris",
+  "name": "Paris",
+  "country": "France",
+  "description": "Explore the City of Light from above, discovering world-famous monuments and historic architecture.",
+  "thumbnailUrl": "/images/cities/paris-thumb.webp",
+  "geo": {
+    "timezone": "Europe/Paris",
+    "lat": 48.8584,
+    "lng": 2.2945,
+    "radiusKm": 2.0
+  },
+  "model": {
+    "url": "/models/paris/scene.spz",
+    "fileSizeMB": 0.12,
+    "dracoCompressed": false
+  },
+  "droneConfig": {
+    "spawnPosition": [0, 45, 80],
+    "lookAt": [0, 10, 0],
+    "moveSpeed": 25,
+    "bounds": {
+      "minX": -150,
+      "maxX": 150,
+      "minZ": -150,
+      "maxZ": 150
+    }
+  },
+  "loadingTrivia": [
+    "Did you know? The Eiffel Tower grows up to 15 cm taller during hot summer days!",
+    "Paris has over 30,000 trees planted along its streets and parks."
+  ],
+  "landmarks": [
+    {
+      "id": "eiffel-tower",
+      "name": "Eiffel Tower",
+      "category": "Monument",
+      "meshName": "Landmark_EiffelTower",
+      "position": [0, 35, 0],
+      "triggerRadius": 60,
+      "shortSummary": "An iconic iron lattice tower built for the 1889 World's Fair.",
+      "detailedDescription": "Designed by Gustave Eiffel, this 330-meter-tall tower was once the tallest man-made structure in the world. Today, it welcomes millions of visitors every year.",
+      "funFacts": [
+        "It takes 60 tons of paint every 7 years to keep it from rusting.",
+        "There are 1,665 steps to reach the very top."
+      ],
+      "yearBuilt": 1889,
+      "imageUrl": "/images/landmarks/eiffel-tower.webp"
+    },
+    {
+      "id": "louvre-museum",
+      "name": "Louvre Museum",
+      "category": "Museum",
+      "meshName": "Landmark_Louvre",
+      "position": [65, 18, -40],
+      "triggerRadius": 55,
+      "shortSummary": "The world's largest art museum, famous for its glass pyramid entrance.",
+      "detailedDescription": "Originally built as a medieval fortress and royal palace, the Louvre now houses thousands of historic artworks, including the Mona Lisa.",
+      "funFacts": [
+        "The glass pyramid at the entrance is made of 673 panes of glass.",
+        "If you spent 30 seconds at every artwork, it would take over 100 days to see them all!"
+      ],
+      "yearBuilt": 1793,
+      "imageUrl": "/images/landmarks/louvre-museum.webp"
+    },
+    {
+      "id": "arc-de-triomphe",
+      "name": "Arc de Triomphe",
+      "category": "Historic",
+      "meshName": "Landmark_ArcDeTriomphe",
+      "position": [-70, 25, -55],
+      "triggerRadius": 50,
+      "shortSummary": "A grand stone arch standing at the center of twelve radiating avenues.",
+      "detailedDescription": "Standing 50 meters tall at the western end of the Champs-Élysées, the Arc de Triomphe honors those who fought and served for France.",
+      "funFacts": [
+        "Twelve major avenues meet around the arch like spokes on a giant wheel.",
+        "It took 30 years to finish building the arch."
+      ],
+      "yearBuilt": 1836,
+      "imageUrl": "/images/landmarks/arc-de-triomphe.webp"
+    }
+  ]
+}

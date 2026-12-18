@@ -9,6 +9,19 @@ const MIN_ALTITUDE = 15;
 const DAMPING_LAMBDA = 4.5;
 const TRANSITION_DURATION_SEC = 2.6;
 
+const FLIGHT_KEYS = new Set<string>([
+  'KeyW',
+  'KeyA',
+  'KeyS',
+  'KeyD',
+  'KeyQ',
+  'KeyE',
+  'ArrowUp',
+  'ArrowDown',
+  'ArrowLeft',
+  'ArrowRight',
+]);
+
 interface FlightTransition {
   startPos: THREE.Vector3;
   startLookAt: THREE.Vector3;
@@ -411,30 +424,30 @@ export class FlythroughCameraController {
   };
 
   private readonly handleKeyDown = (event: KeyboardEvent): void => {
+    if (
+      event.defaultPrevented ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.altKey
+    ) {
+      return;
+    }
+
     const target = event.target as HTMLElement | null;
     if (
       target &&
       (target.tagName === 'INPUT' ||
         target.tagName === 'SELECT' ||
-        target.tagName === 'TEXTAREA')
+        target.tagName === 'TEXTAREA' ||
+        target.isContentEditable ||
+        target.closest(
+          '[role="listbox"], [role="option"], [role="menu"], [role="menuitem"], [aria-expanded="true"]',
+        ) !== null)
     ) {
       return;
     }
 
-    const flightKeys = [
-      'KeyW',
-      'KeyA',
-      'KeyS',
-      'KeyD',
-      'KeyQ',
-      'KeyE',
-      'ArrowUp',
-      'ArrowDown',
-      'ArrowLeft',
-      'ArrowRight',
-    ];
-
-    if (flightKeys.includes(event.code)) {
+    if (FLIGHT_KEYS.has(event.code)) {
       if (this.mode === 'flythrough') {
         this.setMode('orbit');
       }

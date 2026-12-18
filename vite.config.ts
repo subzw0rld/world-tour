@@ -115,5 +115,20 @@ export default defineConfig({
   },
   build: {
     target: 'esnext',
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('vite/preload-helper')) {
+            return 'preload-helper';
+          }
+          if (id.includes('/node_modules/three/')) {
+            return 'vendor-three';
+          }
+          if (id.includes('/node_modules/3d-tiles-renderer/')) {
+            return 'vendor-3d-tiles';
+          }
+        },
+      },
+    },
   },
 });

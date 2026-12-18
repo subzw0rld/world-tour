@@ -243,9 +243,17 @@ body,
   box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.25);
 }
 
+.hud-select optgroup {
+  background: #050d1a;
+  color: var(--accent-bright);
+  font-weight: 700;
+  font-style: normal;
+}
+
 .hud-select option {
   background: #071120;
   color: #eef7ff;
+  font-weight: 500;
   padding: 8px;
 }
 

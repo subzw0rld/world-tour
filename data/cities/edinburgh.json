@@ -1,0 +1,148 @@
+{
+  "id": "edinburgh",
+  "name": "Edinburgh",
+  "country": "United Kingdom",
+  "featuredLandmarkId": "edinburgh-castle",
+  "lat": 55.9486,
+  "lon": -3.1999,
+  "altitude": 130,
+  "tourDurationSec": 72,
+  "cameraPath": [
+    [
+      0,
+      230,
+      460
+    ],
+    [
+      398,
+      256,
+      230
+    ],
+    [
+      398,
+      204,
+      -230
+    ],
+    [
+      0,
+      230,
+      -460
+    ],
+    [
+      -398,
+      256,
+      -230
+    ],
+    [
+      -398,
+      204,
+      230
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      80,
+      40
+    ],
+    [
+      35,
+      80,
+      20
+    ],
+    [
+      35,
+      80,
+      -20
+    ],
+    [
+      0,
+      80,
+      -40
+    ],
+    [
+      -35,
+      80,
+      -20
+    ],
+    [
+      -35,
+      80,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "edinburgh-castle",
+      "name": "Edinburgh Castle",
+      "category": "Historic Fortress",
+      "yearBuilt": 1130,
+      "heightMeters": 135,
+      "lat": 55.9486,
+      "lon": -3.1999,
+      "altitude": 130,
+      "orbitRadius": 420,
+      "orbitAltitude": 220,
+      "lookAtHeight": 60,
+      "summary": "Ancient royal fortress perched atop Castle Rock, an extinct volcanic crag dominating Scotland’s capital.",
+      "funFacts": [
+        "Houses the Honours of Scotland—the oldest crown jewels in Britain.",
+        "Fires the famous One O’Clock Gun every day except Sunday."
+      ]
+    },
+    {
+      "id": "scott-monument",
+      "name": "Scott Monument",
+      "category": "Gothic Monument",
+      "yearBuilt": 1846,
+      "heightMeters": 61,
+      "lat": 55.9524,
+      "lon": -3.1933,
+      "altitude": 68,
+      "orbitRadius": 340,
+      "orbitAltitude": 185,
+      "lookAtHeight": 45,
+      "summary": "Soaring Victorian Gothic spire in Princes Street Gardens honoring Scottish novelist Sir Walter Scott.",
+      "funFacts": [
+        "The second-largest monument to a writer in the world.",
+        "Visitors climb 287 narrow spiral steps to reach the top viewing platform."
+      ]
+    },
+    {
+      "id": "calton-hill",
+      "name": "Calton Hill",
+      "category": "Hilltop Monument",
+      "yearBuilt": 1829,
+      "heightMeters": 103,
+      "lat": 55.9553,
+      "lon": -3.1825,
+      "altitude": 103,
+      "orbitRadius": 400,
+      "orbitAltitude": 210,
+      "lookAtHeight": 55,
+      "summary": "UNESCO-listed volcanic hill crowned by neoclassical landmarks including the National Monument and Nelson Monument.",
+      "funFacts": [
+        "The unfinished National Monument was inspired by the Parthenon in Athens.",
+        "Earned Edinburgh its nickname as the \"Athens of the North.\""
+      ]
+    },
+    {
+      "id": "holyrood-palace",
+      "name": "Palace of Holyroodhouse",
+      "category": "Royal Palace",
+      "yearBuilt": 1678,
+      "heightMeters": 30,
+      "lat": 55.9527,
+      "lon": -3.1723,
+      "altitude": 42,
+      "orbitRadius": 380,
+      "orbitAltitude": 190,
+      "lookAtHeight": 35,
+      "summary": "Baroque royal residence at the foot of the Royal Mile beside the dramatic ruins of 12th-century Holyrood Abbey.",
+      "funFacts": [
+        "Served as the principal home of Mary, Queen of Scots.",
+        "Sits directly beneath the ancient volcanic peak of Arthur’s Seat."
+      ]
+    }
+  ]
+}

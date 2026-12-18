@@ -1,0 +1,148 @@
+{
+  "id": "brisbane",
+  "name": "Brisbane",
+  "country": "Australia",
+  "featuredLandmarkId": "story-bridge",
+  "lat": -27.4636,
+  "lon": 153.0358,
+  "altitude": 10,
+  "tourDurationSec": 72,
+  "cameraPath": [
+    [
+      0,
+      230,
+      480
+    ],
+    [
+      416,
+      256,
+      240
+    ],
+    [
+      416,
+      204,
+      -240
+    ],
+    [
+      0,
+      230,
+      -480
+    ],
+    [
+      -416,
+      256,
+      -240
+    ],
+    [
+      -416,
+      204,
+      240
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      80,
+      40
+    ],
+    [
+      35,
+      80,
+      20
+    ],
+    [
+      35,
+      80,
+      -20
+    ],
+    [
+      0,
+      80,
+      -40
+    ],
+    [
+      -35,
+      80,
+      -20
+    ],
+    [
+      -35,
+      80,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "story-bridge",
+      "name": "Story Bridge",
+      "category": "Cantilever Bridge",
+      "yearBuilt": 1940,
+      "heightMeters": 74,
+      "lat": -27.4636,
+      "lon": 153.0358,
+      "altitude": 10,
+      "orbitRadius": 460,
+      "orbitAltitude": 215,
+      "lookAtHeight": 55,
+      "summary": "Heritage-listed steel cantilever bridge arching across the Brisbane River between Fortitude Valley and Kangaroo Point.",
+      "funFacts": [
+        "Australia’s longest cantilever bridge, designed by Sydney Harbour Bridge engineer John Bradfield.",
+        "One of only three bridges in the world open for guided twilight climbs."
+      ]
+    },
+    {
+      "id": "south-bank-brisbane",
+      "name": "South Bank & Wheel of Brisbane",
+      "category": "Riverfront Parkland",
+      "yearBuilt": 1992,
+      "heightMeters": 60,
+      "lat": -27.4755,
+      "lon": 153.0211,
+      "altitude": 8,
+      "orbitRadius": 440,
+      "orbitAltitude": 210,
+      "lookAtHeight": 45,
+      "summary": "Subtropical cultural precinct on the southern bend of the Brisbane River featuring Streets Beach lagoon and a 60-meter observation wheel.",
+      "funFacts": [
+        "Created on the former site of World Expo 88.",
+        "Streets Beach is Australia’s only inner-city man-made sandy swimming lagoon."
+      ]
+    },
+    {
+      "id": "brisbane-city-hall",
+      "name": "Brisbane City Hall",
+      "category": "Civic Landmark",
+      "yearBuilt": 1930,
+      "heightMeters": 92,
+      "lat": -27.4689,
+      "lon": 153.0235,
+      "altitude": 15,
+      "orbitRadius": 380,
+      "orbitAltitude": 205,
+      "lookAtHeight": 60,
+      "summary": "Italian Renaissance-inspired sandstone civic hall overlooking King George Square with an iconic 92-meter clock tower.",
+      "funFacts": [
+        "Its clock tower was inspired by St. Mark’s Campanile in Venice.",
+        "Inside sits a circular Main Auditorium modeled after Rome’s Pantheon."
+      ]
+    },
+    {
+      "id": "kangaroo-point-cliffs",
+      "name": "Kangaroo Point Cliffs",
+      "category": "Natural Landmark",
+      "yearBuilt": 1840,
+      "heightMeters": 25,
+      "lat": -27.4769,
+      "lon": 153.0342,
+      "altitude": 25,
+      "orbitRadius": 430,
+      "orbitAltitude": 205,
+      "lookAtHeight": 35,
+      "summary": "Dramatic volcanic tuff cliffs rising directly above the Brisbane River with sweeping views of the downtown skyline.",
+      "funFacts": [
+        "Formed from 230-million-year-old welded volcanic ash known as Brisbane tuff.",
+        "Quarried in the 19th century to supply stone for many of Brisbane’s earliest buildings."
+      ]
+    }
+  ]
+}

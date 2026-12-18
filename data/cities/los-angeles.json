@@ -1,0 +1,148 @@
+{
+  "id": "los-angeles",
+  "name": "Los Angeles (California)",
+  "country": "United States",
+  "featuredLandmarkId": "griffith-observatory",
+  "lat": 34.1184,
+  "lon": -118.3004,
+  "altitude": 346,
+  "tourDurationSec": 74,
+  "cameraPath": [
+    [
+      0,
+      240,
+      500
+    ],
+    [
+      433,
+      266,
+      250
+    ],
+    [
+      433,
+      214,
+      -250
+    ],
+    [
+      0,
+      240,
+      -500
+    ],
+    [
+      -433,
+      266,
+      -250
+    ],
+    [
+      -433,
+      214,
+      250
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      75,
+      40
+    ],
+    [
+      35,
+      75,
+      20
+    ],
+    [
+      35,
+      75,
+      -20
+    ],
+    [
+      0,
+      75,
+      -40
+    ],
+    [
+      -35,
+      75,
+      -20
+    ],
+    [
+      -35,
+      75,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "griffith-observatory",
+      "name": "Griffith Observatory",
+      "category": "Observatory",
+      "yearBuilt": 1935,
+      "heightMeters": 22,
+      "lat": 34.1184,
+      "lon": -118.3004,
+      "altitude": 346,
+      "orbitRadius": 440,
+      "orbitAltitude": 215,
+      "lookAtHeight": 40,
+      "summary": "Art Deco copper-domed observatory perched on the south slope of Mount Hollywood overlooking the Los Angeles Basin.",
+      "funFacts": [
+        "Admission has remained free since opening in 1935 per Griffith J. Griffith’s will.",
+        "Houses a 12-inch Zeiss refracting telescope looked through by millions of visitors."
+      ]
+    },
+    {
+      "id": "hollywood-sign",
+      "name": "Hollywood Sign",
+      "category": "Cultural Landmark",
+      "yearBuilt": 1923,
+      "heightMeters": 14,
+      "lat": 34.1341,
+      "lon": -118.3215,
+      "altitude": 480,
+      "orbitRadius": 460,
+      "orbitAltitude": 210,
+      "lookAtHeight": 30,
+      "summary": "World-famous 14-meter-tall white letters spanning the rugged crest of Mount Lee in the Santa Monica Mountains.",
+      "funFacts": [
+        "Originally read \"HOLLYWOODLAND\" as a temporary real estate advertisement in 1923.",
+        "Rebuilt in 1978 using corrugated steel anchored to deep concrete footings."
+      ]
+    },
+    {
+      "id": "hollywood-bowl",
+      "name": "Hollywood Bowl",
+      "category": "Amphitheater",
+      "yearBuilt": 1922,
+      "heightMeters": 26,
+      "lat": 34.1122,
+      "lon": -118.3391,
+      "altitude": 165,
+      "orbitRadius": 420,
+      "orbitAltitude": 205,
+      "lookAtHeight": 35,
+      "summary": "Iconic concentric-arched bandshell nestled in a natural canyon of the Hollywood Hills.",
+      "funFacts": [
+        "Summer home of the Los Angeles Philharmonic with seating for 17,500 guests.",
+        "Its distinctive white acoustic shell was redesigned in 2004 while preserving its classic silhouette."
+      ]
+    },
+    {
+      "id": "capitol-records",
+      "name": "Capitol Records Building",
+      "category": "Mid-Century Tower",
+      "yearBuilt": 1956,
+      "heightMeters": 46,
+      "lat": 34.1031,
+      "lon": -118.3262,
+      "altitude": 112,
+      "orbitRadius": 360,
+      "orbitAltitude": 190,
+      "lookAtHeight": 45,
+      "summary": "Circular 13-story Hollywood landmark resembling a stack of vinyl records topped by a blinking rooftop spire.",
+      "funFacts": [
+        "The world’s first circular office building, designed by Louis Naidorf.",
+        "Its rooftop beacon continuously blinks \"HOLLYWOOD\" in Morse code."
+      ]
+    }
+  ]
+}

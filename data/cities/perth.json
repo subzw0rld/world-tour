@@ -1,0 +1,148 @@
+{
+  "id": "perth",
+  "name": "Perth",
+  "country": "Australia",
+  "featuredLandmarkId": "elizabeth-quay",
+  "lat": -31.9581,
+  "lon": 115.8575,
+  "altitude": 4,
+  "tourDurationSec": 74,
+  "cameraPath": [
+    [
+      0,
+      235,
+      500
+    ],
+    [
+      433,
+      261,
+      250
+    ],
+    [
+      433,
+      209,
+      -250
+    ],
+    [
+      0,
+      235,
+      -500
+    ],
+    [
+      -433,
+      261,
+      -250
+    ],
+    [
+      -433,
+      209,
+      250
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      80,
+      40
+    ],
+    [
+      35,
+      80,
+      20
+    ],
+    [
+      35,
+      80,
+      -20
+    ],
+    [
+      0,
+      80,
+      -40
+    ],
+    [
+      -35,
+      80,
+      -20
+    ],
+    [
+      -35,
+      80,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "elizabeth-quay",
+      "name": "Elizabeth Quay & Bell Tower",
+      "category": "Waterfront Precinct",
+      "yearBuilt": 2016,
+      "heightMeters": 82,
+      "lat": -31.9581,
+      "lon": 115.8575,
+      "altitude": 4,
+      "orbitRadius": 450,
+      "orbitAltitude": 215,
+      "lookAtHeight": 55,
+      "summary": "Sculptural Swan River inlet framed by a double-arched pedestrian bridge and the glass-spired Bell Tower.",
+      "funFacts": [
+        "The Bell Tower houses the 14th-century royal bells of London’s St Martin-in-the-Fields.",
+        "Connects Perth’s downtown skyscrapers directly to the wide expanse of Perth Water."
+      ]
+    },
+    {
+      "id": "kings-park-perth",
+      "name": "Kings Park & War Memorial",
+      "category": "Hilltop Park",
+      "yearBuilt": 1895,
+      "heightMeters": 65,
+      "lat": -31.9609,
+      "lon": 115.8442,
+      "altitude": 65,
+      "orbitRadius": 460,
+      "orbitAltitude": 220,
+      "lookAtHeight": 45,
+      "summary": "One of the world’s largest inner-city parks perched atop Mount Eliza with panoramic views over the Swan River and city skyline.",
+      "funFacts": [
+        "Covers 400 hectares—larger than New York’s Central Park—with two-thirds preserved as native bushland.",
+        "Features the Lotterywest Federation Walkway suspended among eucalyptus canopies."
+      ]
+    },
+    {
+      "id": "optus-stadium",
+      "name": "Optus Stadium",
+      "category": "Stadium",
+      "yearBuilt": 2018,
+      "heightMeters": 42,
+      "lat": -31.9511,
+      "lon": 115.889,
+      "altitude": 5,
+      "orbitRadius": 480,
+      "orbitAltitude": 220,
+      "lookAtHeight": 45,
+      "summary": "Bronze-anodized 60,000-seat multi-purpose stadium on the Burswood Peninsula celebrated for its glowing night facade.",
+      "funFacts": [
+        "Named the World’s Most Beautiful Sports Facility at the Prix Versailles awards in 2019.",
+        "Clad in bronze facade louvers reflecting Western Australia’s geology."
+      ]
+    },
+    {
+      "id": "matagarup-bridge",
+      "name": "Matagarup Bridge",
+      "category": "Suspension Footbridge",
+      "yearBuilt": 2018,
+      "heightMeters": 72,
+      "lat": -31.9545,
+      "lon": 115.8854,
+      "altitude": 4,
+      "orbitRadius": 380,
+      "orbitAltitude": 185,
+      "lookAtHeight": 35,
+      "summary": "Twisting black-and-white cable-stayed pedestrian bridge arching across the Swan River like two intertwined black swans.",
+      "funFacts": [
+        "Its 72-meter wishbone arches are inspired by the native Western Australian black swan.",
+        "Visitors can climb the main arch and zip-line down to the riverbank."
+      ]
+    }
+  ]
+}

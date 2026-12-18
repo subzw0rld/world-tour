@@ -1,0 +1,148 @@
+{
+  "id": "melbourne",
+  "name": "Melbourne",
+  "country": "Australia",
+  "featuredLandmarkId": "flinders-street-station",
+  "lat": -37.8183,
+  "lon": 144.9671,
+  "altitude": 12,
+  "tourDurationSec": 75,
+  "cameraPath": [
+    [
+      0,
+      240,
+      500
+    ],
+    [
+      433,
+      266,
+      250
+    ],
+    [
+      433,
+      214,
+      -250
+    ],
+    [
+      0,
+      240,
+      -500
+    ],
+    [
+      -433,
+      266,
+      -250
+    ],
+    [
+      -433,
+      214,
+      250
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      95,
+      40
+    ],
+    [
+      35,
+      95,
+      20
+    ],
+    [
+      35,
+      95,
+      -20
+    ],
+    [
+      0,
+      95,
+      -40
+    ],
+    [
+      -35,
+      95,
+      -20
+    ],
+    [
+      -35,
+      95,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "flinders-street-station",
+      "name": "Flinders Street Station",
+      "category": "Historic Railway Station",
+      "yearBuilt": 1910,
+      "heightMeters": 38,
+      "lat": -37.8183,
+      "lon": 144.9671,
+      "altitude": 12,
+      "orbitRadius": 400,
+      "orbitAltitude": 200,
+      "lookAtHeight": 40,
+      "summary": "Edwardian yellow-and-copper-domed railway landmark anchoring the corner of Flinders and Swanston Streets beside Federation Square.",
+      "funFacts": [
+        "Australia’s oldest railway station site, first opened in 1854.",
+        "The row of nine clocks above the main entrance is Melbourne’s classic meeting spot."
+      ]
+    },
+    {
+      "id": "eureka-tower",
+      "name": "Eureka Tower",
+      "category": "Skyscraper",
+      "yearBuilt": 2006,
+      "heightMeters": 297,
+      "lat": -37.8213,
+      "lon": 144.9647,
+      "altitude": 8,
+      "orbitRadius": 500,
+      "orbitAltitude": 300,
+      "lookAtHeight": 160,
+      "summary": "297-meter Southbank residential tower crowned in 24-karat gold-plated glass overlooking the Yarra River.",
+      "funFacts": [
+        "Named after the 1854 Eureka Stockade goldfields rebellion in Victoria.",
+        "Features The Edge—a transparent glass cube that slides out from the 88th floor."
+      ]
+    },
+    {
+      "id": "mcg-melbourne",
+      "name": "Melbourne Cricket Ground (MCG)",
+      "category": "Stadium",
+      "yearBuilt": 1853,
+      "heightMeters": 48,
+      "lat": -37.82,
+      "lon": 144.9834,
+      "altitude": 18,
+      "orbitRadius": 480,
+      "orbitAltitude": 225,
+      "lookAtHeight": 45,
+      "summary": "Colossal 100,000-seat sporting cauldron set inside Yarra Park, spiritual home of Australian Rules football and Test cricket.",
+      "funFacts": [
+        "The largest stadium in the Southern Hemisphere with capacity over 100,000.",
+        "Hosted the 1956 Summer Olympics and the very first Test cricket match in 1877."
+      ]
+    },
+    {
+      "id": "royal-exhibition-building",
+      "name": "Royal Exhibition Building",
+      "category": "Heritage Pavilion",
+      "yearBuilt": 1880,
+      "heightMeters": 68,
+      "lat": -37.8047,
+      "lon": 144.9717,
+      "altitude": 30,
+      "orbitRadius": 420,
+      "orbitAltitude": 210,
+      "lookAtHeight": 50,
+      "summary": "Grand 19th-century domed exhibition hall set in Carlton Gardens, Australia’s first UNESCO World Heritage building.",
+      "funFacts": [
+        "Hosted the opening of the very first Parliament of Australia in 1901.",
+        "One of the world’s last surviving 19th-century Great Exhibition halls."
+      ]
+    }
+  ]
+}

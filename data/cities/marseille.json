@@ -1,0 +1,100 @@
+{
+  "id": "marseille",
+  "name": "Marseille",
+  "country": "France",
+  "featuredLandmarkId": "notre-dame-de-la-garde",
+  "lat": 43.2840,
+  "lon": 5.3712,
+  "altitude": 154,
+  "tourDurationSec": 72,
+  "cameraPath": [
+    [0, 210, 440],
+    [480, 220, -280],
+    [320, 240, -1180],
+    [-640, 230, -1420],
+    [-920, 210, -820],
+    [-460, 200, 220]
+  ],
+  "lookAtPath": [
+    [0, 75, 0],
+    [220, 35, -760],
+    [240, 30, -1220],
+    [-760, 35, -1380],
+    [-540, 45, -1580],
+    [0, 70, 0]
+  ],
+  "landmarks": [
+    {
+      "id": "notre-dame-de-la-garde",
+      "name": "Notre-Dame de la Garde",
+      "category": "Basilica",
+      "yearBuilt": 1864,
+      "heightMeters": 60,
+      "lat": 43.2840,
+      "lon": 5.3712,
+      "altitude": 154,
+      "orbitRadius": 420,
+      "orbitAltitude": 220,
+      "lookAtHeight": 75,
+      "summary": "Romano-Byzantine hilltop basilica watching over Marseille's coastline, topped by an 11-meter gilded statue of the Virgin and Child.",
+      "funFacts": [
+        "Affectionately called 'La Bonne Mère' (The Good Mother) by locals and sailors.",
+        "Stands on Marseille's highest natural limestone peak at 154 meters."
+      ]
+    },
+    {
+      "id": "vieux-port-marseille",
+      "name": "Old Port (Vieux-Port)",
+      "category": "Historic Harbor",
+      "yearBuilt": 1660,
+      "heightMeters": 12,
+      "lat": 43.2951,
+      "lon": 5.3744,
+      "altitude": 4,
+      "orbitRadius": 460,
+      "orbitAltitude": 210,
+      "lookAtHeight": 30,
+      "summary": "Ancient Mediterranean harbor founded by Greek mariners 2,600 years ago, framed by twin forts and Norman Foster's mirrored pavilion.",
+      "funFacts": [
+        "Continuously used as a seaport since 600 BCE.",
+        "Features L'Ombrière, a 46-meter polished stainless-steel canopy reflecting harbor life."
+      ]
+    },
+    {
+      "id": "mucem-marseille",
+      "name": "MuCEM & Fort Saint-Jean",
+      "category": "Museum & Fortress",
+      "yearBuilt": 2013,
+      "heightMeters": 19,
+      "lat": 43.2966,
+      "lon": 5.3611,
+      "altitude": 6,
+      "orbitRadius": 380,
+      "orbitAltitude": 185,
+      "lookAtHeight": 35,
+      "summary": "Cube-shaped Museum of European and Mediterranean Civilizations wrapped in delicate concrete latticework, linked by footbridge to Fort Saint-Jean.",
+      "funFacts": [
+        "Its intricate facade is cast from ultra-high-performance fiber-reinforced concrete.",
+        "Connected to the 17th-century coastal fortress by a 115-meter slender aerial walkway."
+      ]
+    },
+    {
+      "id": "cathedrale-la-major",
+      "name": "Cathédrale La Major",
+      "category": "Cathedral",
+      "yearBuilt": 1893,
+      "heightMeters": 70,
+      "lat": 43.2996,
+      "lon": 5.3649,
+      "altitude": 10,
+      "orbitRadius": 400,
+      "orbitAltitude": 200,
+      "lookAtHeight": 55,
+      "summary": "Monumental waterfront cathedral built in alternating bands of green Florentine stone and white marble in Byzantine-Romanesque style.",
+      "funFacts": [
+        "Stretches 142 meters long with a central dome rising 70 meters above the quay.",
+        "Built right beside the 12th-century Old Major church that still stands adjacent."
+      ]
+    }
+  ]
+}

@@ -1,6 +1,118 @@
 {
-  "count": 4,
+  "count": 30,
   "cities": [
+    {
+      "id": "athens",
+      "name": "Athens",
+      "country": "Greece",
+      "featuredLandmarkId": "acropolis-parthenon",
+      "landmarkCount": 4,
+      "file": "/data/cities/athens.json"
+    },
+    {
+      "id": "auckland",
+      "name": "Auckland",
+      "country": "New Zealand",
+      "featuredLandmarkId": "sky-tower-auckland",
+      "landmarkCount": 4,
+      "file": "/data/cities/auckland.json"
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "country": "Spain",
+      "featuredLandmarkId": "sagrada-familia",
+      "landmarkCount": 4,
+      "file": "/data/cities/barcelona.json"
+    },
+    {
+      "id": "boston",
+      "name": "Boston (Massachusetts)",
+      "country": "United States",
+      "featuredLandmarkId": "prudential-tower",
+      "landmarkCount": 4,
+      "file": "/data/cities/boston.json"
+    },
+    {
+      "id": "brisbane",
+      "name": "Brisbane",
+      "country": "Australia",
+      "featuredLandmarkId": "story-bridge",
+      "landmarkCount": 4,
+      "file": "/data/cities/brisbane.json"
+    },
+    {
+      "id": "edinburgh",
+      "name": "Edinburgh",
+      "country": "United Kingdom",
+      "featuredLandmarkId": "edinburgh-castle",
+      "landmarkCount": 4,
+      "file": "/data/cities/edinburgh.json"
+    },
+    {
+      "id": "geneva",
+      "name": "Geneva",
+      "country": "Switzerland",
+      "featuredLandmarkId": "jet-deau",
+      "landmarkCount": 4,
+      "file": "/data/cities/geneva.json"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "country": "United Kingdom",
+      "featuredLandmarkId": "big-ben",
+      "landmarkCount": 4,
+      "file": "/data/cities/london.json"
+    },
+    {
+      "id": "los-angeles",
+      "name": "Los Angeles (California)",
+      "country": "United States",
+      "featuredLandmarkId": "griffith-observatory",
+      "landmarkCount": 4,
+      "file": "/data/cities/los-angeles.json"
+    },
+    {
+      "id": "lyon",
+      "name": "Lyon",
+      "country": "France",
+      "featuredLandmarkId": "notre-dame-de-fourviere",
+      "landmarkCount": 4,
+      "file": "/data/cities/lyon.json"
+    },
+    {
+      "id": "madrid",
+      "name": "Madrid",
+      "country": "Spain",
+      "featuredLandmarkId": "royal-palace-madrid",
+      "landmarkCount": 4,
+      "file": "/data/cities/madrid.json"
+    },
+    {
+      "id": "marseille",
+      "name": "Marseille",
+      "country": "France",
+      "featuredLandmarkId": "notre-dame-de-la-garde",
+      "landmarkCount": 4,
+      "file": "/data/cities/marseille.json"
+    },
+    {
+      "id": "melbourne",
+      "name": "Melbourne",
+      "country": "Australia",
+      "featuredLandmarkId": "flinders-street-station",
+      "landmarkCount": 4,
+      "file": "/data/cities/melbourne.json"
+    },
+    {
+      "id": "miami",
+      "name": "Miami (Florida)",
+      "country": "United States",
+      "featuredLandmarkId": "brickell-skyline",
+      "landmarkCount": 4,
+      "file": "/data/cities/miami.json"
+    },
     {
       "id": "new-york",
       "name": "New York",
@@ -8,6 +120,30 @@
       "featuredLandmarkId": "empire-state-building",
       "landmarkCount": 4,
       "file": "/data/cities/new-york.json"
+    },
+    {
+      "id": "nice",
+      "name": "Nice",
+      "country": "France",
+      "featuredLandmarkId": "promenade-des-anglais",
+      "landmarkCount": 4,
+      "file": "/data/cities/nice.json"
+    },
+    {
+      "id": "normandy",
+      "name": "Normandy",
+      "country": "France",
+      "featuredLandmarkId": "mont-saint-michel",
+      "landmarkCount": 4,
+      "file": "/data/cities/normandy.json"
+    },
+    {
+      "id": "ottawa",
+      "name": "Ottawa",
+      "country": "Canada",
+      "featuredLandmarkId": "parliament-hill",
+      "landmarkCount": 4,
+      "file": "/data/cities/ottawa.json"
     },
     {
       "id": "paris",
@@ -18,6 +154,30 @@
       "file": "/data/cities/paris.json"
     },
     {
+      "id": "perth",
+      "name": "Perth",
+      "country": "Australia",
+      "featuredLandmarkId": "elizabeth-quay",
+      "landmarkCount": 4,
+      "file": "/data/cities/perth.json"
+    },
+    {
+      "id": "queenstown",
+      "name": "Queenstown",
+      "country": "New Zealand",
+      "featuredLandmarkId": "skyline-bobs-peak",
+      "landmarkCount": 4,
+      "file": "/data/cities/queenstown.json"
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "country": "Italy",
+      "featuredLandmarkId": "colosseum",
+      "landmarkCount": 4,
+      "file": "/data/cities/rome.json"
+    },
+    {
       "id": "san-francisco",
       "name": "San Francisco",
       "country": "United States",
@@ -26,12 +186,60 @@
       "file": "/data/cities/san-francisco.json"
     },
     {
+      "id": "singapore",
+      "name": "Singapore",
+      "country": "Singapore",
+      "featuredLandmarkId": "marina-bay-sands",
+      "landmarkCount": 4,
+      "file": "/data/cities/singapore.json"
+    },
+    {
+      "id": "sydney",
+      "name": "Sydney",
+      "country": "Australia",
+      "featuredLandmarkId": "sydney-opera-house",
+      "landmarkCount": 4,
+      "file": "/data/cities/sydney.json"
+    },
+    {
       "id": "tokyo",
       "name": "Tokyo",
       "country": "Japan",
       "featuredLandmarkId": "tokyo-tower",
       "landmarkCount": 4,
       "file": "/data/cities/tokyo.json"
+    },
+    {
+      "id": "toronto",
+      "name": "Toronto (Ontario)",
+      "country": "Canada",
+      "featuredLandmarkId": "cn-tower",
+      "landmarkCount": 4,
+      "file": "/data/cities/toronto.json"
+    },
+    {
+      "id": "venice",
+      "name": "Venice",
+      "country": "Italy",
+      "featuredLandmarkId": "st-marks-basilica",
+      "landmarkCount": 4,
+      "file": "/data/cities/venice.json"
+    },
+    {
+      "id": "wellington",
+      "name": "Wellington",
+      "country": "New Zealand",
+      "featuredLandmarkId": "beehive-parliament",
+      "landmarkCount": 4,
+      "file": "/data/cities/wellington.json"
+    },
+    {
+      "id": "zurich",
+      "name": "Zurich",
+      "country": "Switzerland",
+      "featuredLandmarkId": "grossmunster",
+      "landmarkCount": 4,
+      "file": "/data/cities/zurich.json"
     }
   ]
 }

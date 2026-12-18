@@ -1,0 +1,148 @@
+{
+  "id": "toronto",
+  "name": "Toronto (Ontario)",
+  "country": "Canada",
+  "featuredLandmarkId": "cn-tower",
+  "lat": 43.6426,
+  "lon": -79.3871,
+  "altitude": 80,
+  "tourDurationSec": 75,
+  "cameraPath": [
+    [
+      0,
+      310,
+      560
+    ],
+    [
+      485,
+      336,
+      280
+    ],
+    [
+      485,
+      284,
+      -280
+    ],
+    [
+      0,
+      310,
+      -560
+    ],
+    [
+      -485,
+      336,
+      -280
+    ],
+    [
+      -485,
+      284,
+      280
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      175,
+      40
+    ],
+    [
+      35,
+      175,
+      20
+    ],
+    [
+      35,
+      175,
+      -20
+    ],
+    [
+      0,
+      175,
+      -40
+    ],
+    [
+      -35,
+      175,
+      -20
+    ],
+    [
+      -35,
+      175,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "cn-tower",
+      "name": "CN Tower",
+      "category": "Observation Tower",
+      "yearBuilt": 1976,
+      "heightMeters": 553,
+      "lat": 43.6426,
+      "lon": -79.3871,
+      "altitude": 80,
+      "orbitRadius": 560,
+      "orbitAltitude": 360,
+      "lookAtHeight": 240,
+      "summary": "Soaring concrete communications and observation tower defining Toronto’s Lake Ontario waterfront skyline.",
+      "funFacts": [
+        "Held the record as the world’s tallest freestanding structure for 32 years.",
+        "Its EdgeWalk lets harnessed visitors stroll outdoors 356 meters above the street."
+      ]
+    },
+    {
+      "id": "rogers-centre",
+      "name": "Rogers Centre",
+      "category": "Stadium",
+      "yearBuilt": 1989,
+      "heightMeters": 86,
+      "lat": 43.6414,
+      "lon": -79.3894,
+      "altitude": 80,
+      "orbitRadius": 440,
+      "orbitAltitude": 225,
+      "lookAtHeight": 55,
+      "summary": "Landmark downtown ballpark right beside the CN Tower, famous as the first stadium with a fully motorized retractable roof.",
+      "funFacts": [
+        "Its 11,000-ton roof opens or closes completely in about 20 minutes.",
+        "Home to Major League Baseball’s Toronto Blue Jays."
+      ]
+    },
+    {
+      "id": "toronto-city-hall",
+      "name": "Toronto City Hall",
+      "category": "Modernist Landmark",
+      "yearBuilt": 1965,
+      "heightMeters": 99,
+      "lat": 43.6534,
+      "lon": -79.3841,
+      "altitude": 90,
+      "orbitRadius": 400,
+      "orbitAltitude": 215,
+      "lookAtHeight": 65,
+      "summary": "Twin curved modernist towers cradling a saucer-shaped Council Chamber above Nathan Phillips Square.",
+      "funFacts": [
+        "Designed by Finnish architect Viljo Revell after winning a 500-entry global competition.",
+        "Framed from above, the two towers and central dome resemble a watchful eye."
+      ]
+    },
+    {
+      "id": "royal-ontario-museum",
+      "name": "Royal Ontario Museum",
+      "category": "Museum",
+      "yearBuilt": 2007,
+      "heightMeters": 38,
+      "lat": 43.6677,
+      "lon": -79.3948,
+      "altitude": 112,
+      "orbitRadius": 400,
+      "orbitAltitude": 205,
+      "lookAtHeight": 40,
+      "summary": "Canada’s largest museum of world cultures and natural history, dramatically fused with Daniel Libeskind’s angular aluminum-and-glass Crystal.",
+      "funFacts": [
+        "The Michael Lee-Chin Crystal was sketched by Libeskind on a napkin inspired by mineral specimens.",
+        "Holds more than 18 million artworks, cultural objects, and natural history specimens."
+      ]
+    }
+  ]
+}

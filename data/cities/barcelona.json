@@ -1,0 +1,148 @@
+{
+  "id": "barcelona",
+  "name": "Barcelona",
+  "country": "Spain",
+  "featuredLandmarkId": "sagrada-familia",
+  "lat": 41.4036,
+  "lon": 2.1744,
+  "altitude": 30,
+  "tourDurationSec": 75,
+  "cameraPath": [
+    [
+      0,
+      240,
+      480
+    ],
+    [
+      416,
+      266,
+      240
+    ],
+    [
+      416,
+      214,
+      -240
+    ],
+    [
+      0,
+      240,
+      -480
+    ],
+    [
+      -416,
+      266,
+      -240
+    ],
+    [
+      -416,
+      214,
+      240
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      100,
+      40
+    ],
+    [
+      35,
+      100,
+      20
+    ],
+    [
+      35,
+      100,
+      -20
+    ],
+    [
+      0,
+      100,
+      -40
+    ],
+    [
+      -35,
+      100,
+      -20
+    ],
+    [
+      -35,
+      100,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "sagrada-familia",
+      "name": "Basílica de la Sagrada Família",
+      "category": "Basilica",
+      "yearBuilt": 1882,
+      "heightMeters": 172,
+      "lat": 41.4036,
+      "lon": 2.1744,
+      "altitude": 30,
+      "orbitRadius": 440,
+      "orbitAltitude": 235,
+      "lookAtHeight": 95,
+      "summary": "Antoni Gaudí’s monumental Catalan Modernisme basilica rising above Eixample with sculptural spires inspired by nature.",
+      "funFacts": [
+        "Under continuous construction since 1882, surpassing the building time of the Great Pyramid.",
+        "Its central Tower of Jesus Christ reaches 172.5 meters, just shy of Montjuïc hill."
+      ]
+    },
+    {
+      "id": "torre-glories",
+      "name": "Torre Glòries",
+      "category": "Skyscraper",
+      "yearBuilt": 2005,
+      "heightMeters": 144,
+      "lat": 41.4034,
+      "lon": 2.1895,
+      "altitude": 20,
+      "orbitRadius": 400,
+      "orbitAltitude": 230,
+      "lookAtHeight": 90,
+      "summary": "Bullet-shaped high-tech tower designed by Jean Nouvel clad in 4,500 luminous glass louvers.",
+      "funFacts": [
+        "Inspired by the jagged peaks of Montserrat and a geyser rising into the air.",
+        "Illuminated at night by more than 4,500 programmable LED devices."
+      ]
+    },
+    {
+      "id": "casa-batllo",
+      "name": "Casa Batlló",
+      "category": "Modernist Landmark",
+      "yearBuilt": 1906,
+      "heightMeters": 32,
+      "lat": 41.3917,
+      "lon": 2.1649,
+      "altitude": 28,
+      "orbitRadius": 340,
+      "orbitAltitude": 185,
+      "lookAtHeight": 35,
+      "summary": "Antoni Gaudí’s kaleidoscopic townhouse on Passeig de Gràcia topped by an iridescent dragon-scale ceramic roof.",
+      "funFacts": [
+        "Features almost no straight lines across its undulating sandstone and mosaic facade.",
+        "Its roof ridge evokes the legend of Saint George and the dragon."
+      ]
+    },
+    {
+      "id": "park-guell",
+      "name": "Park Güell",
+      "category": "Public Park",
+      "yearBuilt": 1914,
+      "heightMeters": 150,
+      "lat": 41.4145,
+      "lon": 2.1527,
+      "altitude": 150,
+      "orbitRadius": 430,
+      "orbitAltitude": 215,
+      "lookAtHeight": 45,
+      "summary": "Hillside garden complex of serpentine trencadís mosaic terraces, viaducts, and fairytale pavilions overlooking the Mediterranean.",
+      "funFacts": [
+        "Originally conceived as an exclusive 60-home garden suburb before becoming a public park.",
+        "Its undulating tiled bench is one of the longest continuous benches in the world."
+      ]
+    }
+  ]
+}

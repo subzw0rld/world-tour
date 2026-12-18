@@ -1,0 +1,148 @@
+{
+  "id": "athens",
+  "name": "Athens",
+  "country": "Greece",
+  "featuredLandmarkId": "acropolis-parthenon",
+  "lat": 37.9715,
+  "lon": 23.7267,
+  "altitude": 150,
+  "tourDurationSec": 72,
+  "cameraPath": [
+    [
+      0,
+      230,
+      460
+    ],
+    [
+      398,
+      256,
+      230
+    ],
+    [
+      398,
+      204,
+      -230
+    ],
+    [
+      0,
+      230,
+      -460
+    ],
+    [
+      -398,
+      256,
+      -230
+    ],
+    [
+      -398,
+      204,
+      230
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      75,
+      40
+    ],
+    [
+      35,
+      75,
+      20
+    ],
+    [
+      35,
+      75,
+      -20
+    ],
+    [
+      0,
+      75,
+      -40
+    ],
+    [
+      -35,
+      75,
+      -20
+    ],
+    [
+      -35,
+      75,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "acropolis-parthenon",
+      "name": "Acropolis & Parthenon",
+      "category": "Ancient Citadel",
+      "yearBuilt": -438,
+      "heightMeters": 156,
+      "lat": 37.9715,
+      "lon": 23.7267,
+      "altitude": 150,
+      "orbitRadius": 430,
+      "orbitAltitude": 220,
+      "lookAtHeight": 55,
+      "summary": "Rocky limestone citadel rising above Athens, crowned by the Pentelic marble Doric colonnades of the Parthenon.",
+      "funFacts": [
+        "Subtle optical refinements give its columns a gentle upward curve so they appear perfectly straight.",
+        "Dedicated to Athena Parthenos, patron goddess of classical Athens."
+      ]
+    },
+    {
+      "id": "temple-olympian-zeus",
+      "name": "Temple of Olympian Zeus",
+      "category": "Ancient Temple",
+      "yearBuilt": 131,
+      "heightMeters": 17,
+      "lat": 37.9693,
+      "lon": 23.7331,
+      "altitude": 80,
+      "orbitRadius": 360,
+      "orbitAltitude": 185,
+      "lookAtHeight": 30,
+      "summary": "Colossal Corinthian temple ruins where 15 towering marble columns still rise beside Hadrian’s Arch.",
+      "funFacts": [
+        "Took over 638 years from foundation to completion under Emperor Hadrian.",
+        "Originally boasted 104 colossal columns each standing 17 meters tall."
+      ]
+    },
+    {
+      "id": "panathenaic-stadium",
+      "name": "Panathenaic Stadium",
+      "category": "Marble Stadium",
+      "yearBuilt": 1896,
+      "heightMeters": 25,
+      "lat": 37.9683,
+      "lon": 23.7411,
+      "altitude": 85,
+      "orbitRadius": 420,
+      "orbitAltitude": 205,
+      "lookAtHeight": 35,
+      "summary": "Horseshoe-shaped stadium built entirely of white Pentelic marble, site of the first modern Olympic Games in 1896.",
+      "funFacts": [
+        "The only major stadium in the world constructed entirely from marble.",
+        "Still serves as the official handover venue for the Olympic Flame."
+      ]
+    },
+    {
+      "id": "ancient-agora-athens",
+      "name": "Ancient Agora & Temple of Hephaestus",
+      "category": "Archaeological Site",
+      "yearBuilt": -415,
+      "heightMeters": 14,
+      "lat": 37.9756,
+      "lon": 23.7214,
+      "altitude": 68,
+      "orbitRadius": 380,
+      "orbitAltitude": 190,
+      "lookAtHeight": 30,
+      "summary": "Civic heart of classical democracy featuring the reconstructed Stoa of Attalos and Greece’s best-preserved Doric temple.",
+      "funFacts": [
+        "Socrates and Plato regularly debated philosophy along its shaded colonnades.",
+        "The Temple of Hephaestus retains almost its entire original marble roof."
+      ]
+    }
+  ]
+}

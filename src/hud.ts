@@ -135,12 +135,35 @@ export class HudController {
 
   public setCityList(cities: CityManifestEntry[], selectedId?: string): void {
     this.citySelect.replaceChildren();
+
+    const citiesByCountry = new Map<string, CityManifestEntry[]>();
     for (const city of cities) {
-      const option = document.createElement('option');
-      option.value = city.id;
-      option.textContent = `${city.name}, ${city.country}`;
-      this.citySelect.appendChild(option);
+      const group = citiesByCountry.get(city.country) ?? [];
+      group.push(city);
+      citiesByCountry.set(city.country, group);
     }
+
+    const sortedCountries = Array.from(citiesByCountry.keys()).sort((a, b) =>
+      a.localeCompare(b),
+    );
+
+    for (const country of sortedCountries) {
+      const optgroup = document.createElement('optgroup');
+      optgroup.label = country;
+
+      const countryCities = (citiesByCountry.get(country) ?? []).sort((a, b) =>
+        a.name.localeCompare(b.name),
+      );
+      for (const city of countryCities) {
+        const option = document.createElement('option');
+        option.value = city.id;
+        option.textContent = city.name;
+        optgroup.appendChild(option);
+      }
+
+      this.citySelect.appendChild(optgroup);
+    }
+
     if (selectedId) {
       this.citySelect.value = selectedId;
     }

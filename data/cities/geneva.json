@@ -1,0 +1,148 @@
+{
+  "id": "geneva",
+  "name": "Geneva",
+  "country": "Switzerland",
+  "featuredLandmarkId": "jet-deau",
+  "lat": 46.2074,
+  "lon": 6.1559,
+  "altitude": 372,
+  "tourDurationSec": 72,
+  "cameraPath": [
+    [
+      0,
+      230,
+      480
+    ],
+    [
+      416,
+      256,
+      240
+    ],
+    [
+      416,
+      204,
+      -240
+    ],
+    [
+      0,
+      230,
+      -480
+    ],
+    [
+      -416,
+      256,
+      -240
+    ],
+    [
+      -416,
+      204,
+      240
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      85,
+      40
+    ],
+    [
+      35,
+      85,
+      20
+    ],
+    [
+      35,
+      85,
+      -20
+    ],
+    [
+      0,
+      85,
+      -40
+    ],
+    [
+      -35,
+      85,
+      -20
+    ],
+    [
+      -35,
+      85,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "jet-deau",
+      "name": "Jet d'Eau",
+      "category": "Water Fountain",
+      "yearBuilt": 1891,
+      "heightMeters": 140,
+      "lat": 46.2074,
+      "lon": 6.1559,
+      "altitude": 372,
+      "orbitRadius": 450,
+      "orbitAltitude": 230,
+      "lookAtHeight": 85,
+      "summary": "Towering 140-meter plume of Lake Geneva water jetting skyward at the mouth of the Rhône.",
+      "funFacts": [
+        "Pumps 500 liters of water per second at 200 km/h.",
+        "Originally created in 1886 as a safety pressure-release valve for a hydraulic plant."
+      ]
+    },
+    {
+      "id": "st-pierre-cathedral",
+      "name": "St. Pierre Cathedral",
+      "category": "Cathedral",
+      "yearBuilt": 1252,
+      "heightMeters": 69,
+      "lat": 46.2011,
+      "lon": 6.1485,
+      "altitude": 404,
+      "orbitRadius": 360,
+      "orbitAltitude": 190,
+      "lookAtHeight": 45,
+      "summary": "Romanesque-Gothic cathedral with a neoclassical portico crowning Geneva’s Old Town hilltop.",
+      "funFacts": [
+        "Served as the home church of Protestant reformer John Calvin.",
+        "Beneath the nave lies one of Europe’s largest archaeological crypts."
+      ]
+    },
+    {
+      "id": "palais-des-nations",
+      "name": "Palais des Nations",
+      "category": "Diplomatic Complex",
+      "yearBuilt": 1936,
+      "heightMeters": 35,
+      "lat": 46.2266,
+      "lon": 6.1404,
+      "altitude": 412,
+      "orbitRadius": 480,
+      "orbitAltitude": 225,
+      "lookAtHeight": 40,
+      "summary": "Monumental white marble diplomatic headquarters set in Ariana Park, home to the United Nations Office at Geneva.",
+      "funFacts": [
+        "Originally constructed as the headquarters of the League of Nations.",
+        "Hosts more than 8,000 international diplomatic meetings each year."
+      ]
+    },
+    {
+      "id": "pont-du-mont-blanc",
+      "name": "Pont du Mont-Blanc",
+      "category": "Bridge",
+      "yearBuilt": 1862,
+      "heightMeters": 14,
+      "lat": 46.2064,
+      "lon": 6.1486,
+      "altitude": 373,
+      "orbitRadius": 420,
+      "orbitAltitude": 195,
+      "lookAtHeight": 25,
+      "summary": "Flag-lined central bridge spanning the Rhône outlet from Lake Geneva with clear-day views toward Mont Blanc.",
+      "funFacts": [
+        "Connects Geneva’s Left and Right Banks right beside Rousseau Island.",
+        "Lined with flags of the Swiss Confederation and its 26 cantons."
+      ]
+    }
+  ]
+}

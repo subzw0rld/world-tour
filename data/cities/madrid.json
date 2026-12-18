@@ -1,0 +1,148 @@
+{
+  "id": "madrid",
+  "name": "Madrid",
+  "country": "Spain",
+  "featuredLandmarkId": "royal-palace-madrid",
+  "lat": 40.418,
+  "lon": -3.7143,
+  "altitude": 650,
+  "tourDurationSec": 75,
+  "cameraPath": [
+    [
+      0,
+      230,
+      500
+    ],
+    [
+      433,
+      256,
+      250
+    ],
+    [
+      433,
+      204,
+      -250
+    ],
+    [
+      0,
+      230,
+      -500
+    ],
+    [
+      -433,
+      256,
+      -250
+    ],
+    [
+      -433,
+      204,
+      250
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      75,
+      40
+    ],
+    [
+      35,
+      75,
+      20
+    ],
+    [
+      35,
+      75,
+      -20
+    ],
+    [
+      0,
+      75,
+      -40
+    ],
+    [
+      -35,
+      75,
+      -20
+    ],
+    [
+      -35,
+      75,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "royal-palace-madrid",
+      "name": "Royal Palace of Madrid",
+      "category": "Royal Palace",
+      "yearBuilt": 1764,
+      "heightMeters": 42,
+      "lat": 40.418,
+      "lon": -3.7143,
+      "altitude": 650,
+      "orbitRadius": 440,
+      "orbitAltitude": 215,
+      "lookAtHeight": 45,
+      "summary": "Grand Baroque palace overlooking the Sabatini Gardens and Campo del Moro, the largest functioning royal palace in Europe.",
+      "funFacts": [
+        "Contains 3,418 rooms spanning 135,000 square meters of floor space.",
+        "Built on the site of the medieval Moorish Alcázar destroyed by fire in 1734."
+      ]
+    },
+    {
+      "id": "plaza-mayor-madrid",
+      "name": "Plaza Mayor",
+      "category": "Historic Square",
+      "yearBuilt": 1619,
+      "heightMeters": 24,
+      "lat": 40.4155,
+      "lon": -3.7074,
+      "altitude": 655,
+      "orbitRadius": 360,
+      "orbitAltitude": 190,
+      "lookAtHeight": 35,
+      "summary": "Symmetrical arcaded Habsburg-era square framed by 237 balconies and frescoed Casa de la Panadería.",
+      "funFacts": [
+        "Accessible through nine vaulted archways including the famous Arco de Cuchilleros.",
+        "Centered on a 1616 bronze equestrian statue of King Philip III."
+      ]
+    },
+    {
+      "id": "puerta-de-alcala",
+      "name": "Puerta de Alcalá",
+      "category": "Triumphal Arch",
+      "yearBuilt": 1778,
+      "heightMeters": 22,
+      "lat": 40.42,
+      "lon": -3.6887,
+      "altitude": 665,
+      "orbitRadius": 350,
+      "orbitAltitude": 185,
+      "lookAtHeight": 30,
+      "summary": "Neoclassical granite triumphal gate standing at Plaza de la Independencia beside Retiro Park.",
+      "funFacts": [
+        "The first modern post-Roman triumphal arch erected in Europe, predating Paris’s Arc de Triomphe.",
+        "Designed by Italian architect Francesco Sabatini for King Charles III."
+      ]
+    },
+    {
+      "id": "retiro-crystal-palace",
+      "name": "Retiro Park & Crystal Palace",
+      "category": "Park & Pavilion",
+      "yearBuilt": 1887,
+      "heightMeters": 23,
+      "lat": 40.4136,
+      "lon": -3.682,
+      "altitude": 660,
+      "orbitRadius": 420,
+      "orbitAltitude": 200,
+      "lookAtHeight": 35,
+      "summary": "Delicate wrought-iron and glass conservatory mirrored in a tree-lined pond inside Madrid’s historic royal park.",
+      "funFacts": [
+        "Inspired by London’s Crystal Palace to showcase tropical flora in 1887.",
+        "Part of the Paseo del Prado and Buen Retiro UNESCO World Heritage landscape."
+      ]
+    }
+  ]
+}

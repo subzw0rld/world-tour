@@ -1,0 +1,148 @@
+{
+  "id": "auckland",
+  "name": "Auckland",
+  "country": "New Zealand",
+  "featuredLandmarkId": "sky-tower-auckland",
+  "lat": -36.8485,
+  "lon": 174.7622,
+  "altitude": 35,
+  "tourDurationSec": 75,
+  "cameraPath": [
+    [
+      0,
+      275,
+      520
+    ],
+    [
+      450,
+      301,
+      260
+    ],
+    [
+      450,
+      249,
+      -260
+    ],
+    [
+      0,
+      275,
+      -520
+    ],
+    [
+      -450,
+      301,
+      -260
+    ],
+    [
+      -450,
+      249,
+      260
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      130,
+      40
+    ],
+    [
+      35,
+      130,
+      20
+    ],
+    [
+      35,
+      130,
+      -20
+    ],
+    [
+      0,
+      130,
+      -40
+    ],
+    [
+      -35,
+      130,
+      -20
+    ],
+    [
+      -35,
+      130,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "sky-tower-auckland",
+      "name": "Sky Tower",
+      "category": "Observation Tower",
+      "yearBuilt": 1997,
+      "heightMeters": 328,
+      "lat": -36.8485,
+      "lon": 174.7622,
+      "altitude": 35,
+      "orbitRadius": 520,
+      "orbitAltitude": 310,
+      "lookAtHeight": 175,
+      "summary": "Slender 328-meter telecommunications and observation needle rising above Auckland’s volcanic isthmus and twin harbours.",
+      "funFacts": [
+        "The tallest freestanding structure in the Southern Hemisphere.",
+        "Offers SkyJump—a controlled 192-meter base jump straight down the tower."
+      ]
+    },
+    {
+      "id": "auckland-harbour-bridge",
+      "name": "Auckland Harbour Bridge",
+      "category": "Truss Arch Bridge",
+      "yearBuilt": 1959,
+      "heightMeters": 64,
+      "lat": -36.8306,
+      "lon": 174.7458,
+      "altitude": 5,
+      "orbitRadius": 520,
+      "orbitAltitude": 230,
+      "lookAtHeight": 55,
+      "summary": "Eight-lane steel truss bridge sweeping across Waitematā Harbour between downtown Auckland and the North Shore.",
+      "funFacts": [
+        "Expanded in 1969 with twin steel clip-on lanes fabricated in Japan.",
+        "Illuminated at night by 90,000 solar-powered LED lights."
+      ]
+    },
+    {
+      "id": "auckland-war-memorial-museum",
+      "name": "Auckland War Memorial Museum",
+      "category": "Museum",
+      "yearBuilt": 1929,
+      "heightMeters": 32,
+      "lat": -36.8603,
+      "lon": 174.7777,
+      "altitude": 80,
+      "orbitRadius": 420,
+      "orbitAltitude": 210,
+      "lookAtHeight": 45,
+      "summary": "Neoclassical Portland-stone temple crowning Pukekawa, an ancient volcanic cone inside Auckland Domain.",
+      "funFacts": [
+        "Houses one of the world’s finest collections of Māori and Pacific Island cultural treasures.",
+        "Sits on the crater rim of a 100,000-year-old extinct volcano."
+      ]
+    },
+    {
+      "id": "viaduct-harbour",
+      "name": "Viaduct Harbour",
+      "category": "Marina Precinct",
+      "yearBuilt": 1999,
+      "heightMeters": 22,
+      "lat": -36.8427,
+      "lon": 174.7618,
+      "altitude": 3,
+      "orbitRadius": 420,
+      "orbitAltitude": 195,
+      "lookAtHeight": 30,
+      "summary": "Superyacht basin and waterfront dining district that transformed Auckland into the \"City of Sails.\"",
+      "funFacts": [
+        "Redeveloped from a commercial shipping dock to host the 2000 and 2003 America’s Cup.",
+        "Connected to Wynyard Quarter by a striking bascule footbridge."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "normandy",
+  "name": "Normandy",
+  "country": "France",
+  "featuredLandmarkId": "mont-saint-michel",
+  "lat": 48.6361,
+  "lon": -1.5115,
+  "altitude": 10,
+  "tourDurationSec": 70,
+  "cameraPath": [
+    [0, 220, 520],
+    [480, 210, 140],
+    [420, 230, -380],
+    [-120, 240, -520],
+    [-480, 210, -120],
+    [-380, 195, 420]
+  ],
+  "lookAtPath": [
+    [0, 85, 0],
+    [0, 95, 0],
+    [0, 90, 0],
+    [0, 85, 0],
+    [0, 80, 0],
+    [0, 85, 0]
+  ],
+  "landmarks": [
+    {
+      "id": "mont-saint-michel",
+      "name": "Mont-Saint-Michel Abbey",
+      "category": "Tidal Island Abbey",
+      "yearBuilt": 1023,
+      "heightMeters": 157,
+      "lat": 48.6361,
+      "lon": -1.5115,
+      "altitude": 10,
+      "orbitRadius": 440,
+      "orbitAltitude": 220,
+      "lookAtHeight": 95,
+      "summary": "UNESCO World Heritage tidal island off the Normandy coast crowned by a fortified Benedictine abbey and golden Archangel Michael spire.",
+      "funFacts": [
+        "Europe's highest tidal variations can turn the surrounding bay into open sea within hours.",
+        "The gilded statue of Saint Michael atop the spire stands 157 meters above sea level."
+      ]
+    },
+    {
+      "id": "mont-saint-michel-ramparts",
+      "name": "Medieval Ramparts & Grande Rue",
+      "category": "Fortification",
+      "yearBuilt": 1420,
+      "heightMeters": 35,
+      "lat": 48.6349,
+      "lon": -1.5099,
+      "altitude": 12,
+      "orbitRadius": 310,
+      "orbitAltitude": 165,
+      "lookAtHeight": 45,
+      "summary": "Granite curtain walls, bastions, and winding medieval village lanes that withstood every siege during the Hundred Years' War.",
+      "funFacts": [
+        "Mont-Saint-Michel was the only Norman stronghold never captured by English forces in the Hundred Years' War.",
+        "The steep Grande Rue climbs past 15th- and 16th-century timbered houses toward the abbey stairs."
+      ]
+    },
+    {
+      "id": "pont-passerelle",
+      "name": "Mont-Saint-Michel Footbridge",
+      "category": "Coastal Bridge",
+      "yearBuilt": 2014,
+      "heightMeters": 14,
+      "lat": 48.6272,
+      "lon": -1.5112,
+      "altitude": 6,
+      "orbitRadius": 420,
+      "orbitAltitude": 175,
+      "lookAtHeight": 20,
+      "summary": "Sleek 760-meter stilted causeway designed by Dietmar Feichtinger to let tides flow freely beneath and restore the Mount's island character.",
+      "funFacts": [
+        "Replaced the 1879 solid stone causeway that had caused heavy silt buildup in the bay.",
+        "Curves gently across the tidal flats to frame an uninterrupted approach view of the abbey."
+      ]
+    },
+    {
+      "id": "couesnon-tidal-dam",
+      "name": "Couesnon Tidal Barrage",
+      "category": "Hydraulic Landmark",
+      "yearBuilt": 2009,
+      "heightMeters": 12,
+      "lat": 48.6177,
+      "lon": -1.5114,
+      "altitude": 5,
+      "orbitRadius": 400,
+      "orbitAltitude": 170,
+      "lookAtHeight": 18,
+      "summary": "Modern tidal dam with eight automated sluice gates and a timber viewing terrace that flushes sediment out of the Bay of Mont-Saint-Michel.",
+      "funFacts": [
+        "Stores incoming tidewater and releases controlled surges at low tide to scour away sandbanks.",
+        "Features an iconic wooden deck oriented directly along the axis of Mont-Saint-Michel."
+      ]
+    }
+  ]
+}

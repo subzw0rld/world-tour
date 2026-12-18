@@ -1,0 +1,148 @@
+{
+  "id": "wellington",
+  "name": "Wellington",
+  "country": "New Zealand",
+  "featuredLandmarkId": "beehive-parliament",
+  "lat": -41.2784,
+  "lon": 174.7767,
+  "altitude": 16,
+  "tourDurationSec": 72,
+  "cameraPath": [
+    [
+      0,
+      225,
+      460
+    ],
+    [
+      398,
+      251,
+      230
+    ],
+    [
+      398,
+      199,
+      -230
+    ],
+    [
+      0,
+      225,
+      -460
+    ],
+    [
+      -398,
+      251,
+      -230
+    ],
+    [
+      -398,
+      199,
+      230
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      75,
+      40
+    ],
+    [
+      35,
+      75,
+      20
+    ],
+    [
+      35,
+      75,
+      -20
+    ],
+    [
+      0,
+      75,
+      -40
+    ],
+    [
+      -35,
+      75,
+      -20
+    ],
+    [
+      -35,
+      75,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "beehive-parliament",
+      "name": "The Beehive & Parliament",
+      "category": "Government Landmark",
+      "yearBuilt": 1979,
+      "heightMeters": 72,
+      "lat": -41.2784,
+      "lon": 174.7767,
+      "altitude": 16,
+      "orbitRadius": 400,
+      "orbitAltitude": 205,
+      "lookAtHeight": 50,
+      "summary": "Iconic ten-story stepped circular executive wing beside New Zealand’s neoclassical marble Parliament House.",
+      "funFacts": [
+        "Designed by Sir Basil Spence and base-isolated on lead-rubber bearings for earthquake resilience.",
+        "Its circular terraced profile earned the instant nickname \"The Beehive.\""
+      ]
+    },
+    {
+      "id": "te-papa",
+      "name": "Te Papa Tongarewa",
+      "category": "National Museum",
+      "yearBuilt": 1998,
+      "heightMeters": 30,
+      "lat": -41.2905,
+      "lon": 174.7821,
+      "altitude": 4,
+      "orbitRadius": 420,
+      "orbitAltitude": 200,
+      "lookAtHeight": 35,
+      "summary": "New Zealand’s national museum overlooking Wellington Harbour, celebrating Māori taonga, natural history, and Pacific art.",
+      "funFacts": [
+        "Its full Māori name means \"Container of Treasures.\"",
+        "Rests on 152 shock-absorbing base isolators capable of riding out major earthquakes."
+      ]
+    },
+    {
+      "id": "mount-victoria-lookout",
+      "name": "Mount Victoria Lookout",
+      "category": "Scenic Summit",
+      "yearBuilt": 1931,
+      "heightMeters": 196,
+      "lat": -41.2962,
+      "lon": 174.7942,
+      "altitude": 196,
+      "orbitRadius": 440,
+      "orbitAltitude": 215,
+      "lookAtHeight": 40,
+      "summary": "Forested green-belt peak rising 196 meters above the harbour with sweeping 360-degree views of Wellington and Cook Strait.",
+      "funFacts": [
+        "Features a memorial to polar explorer Rear Admiral Richard E. Byrd.",
+        "Its pine-shaded slopes doubled as Hobbiton Woods in The Lord of the Rings."
+      ]
+    },
+    {
+      "id": "wellington-cable-car",
+      "name": "Wellington Cable Car & Kelburn",
+      "category": "Historic Funicular",
+      "yearBuilt": 1902,
+      "heightMeters": 120,
+      "lat": -41.2847,
+      "lon": 174.7676,
+      "altitude": 120,
+      "orbitRadius": 380,
+      "orbitAltitude": 200,
+      "lookAtHeight": 35,
+      "summary": "Bright red funicular climbing 120 meters from Lambton Quay to the Botanic Garden overlook in Kelburn.",
+      "funFacts": [
+        "Carries over one million passengers up its 612-meter hillside track each year.",
+        "Terminates right beside the Carter Observatory and historic Cable Car Museum."
+      ]
+    }
+  ]
+}

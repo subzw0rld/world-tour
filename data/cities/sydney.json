@@ -1,0 +1,148 @@
+{
+  "id": "sydney",
+  "name": "Sydney",
+  "country": "Australia",
+  "featuredLandmarkId": "sydney-opera-house",
+  "lat": -33.8568,
+  "lon": 151.2153,
+  "altitude": 5,
+  "tourDurationSec": 75,
+  "cameraPath": [
+    [
+      0,
+      240,
+      500
+    ],
+    [
+      433,
+      266,
+      250
+    ],
+    [
+      433,
+      214,
+      -250
+    ],
+    [
+      0,
+      240,
+      -500
+    ],
+    [
+      -433,
+      266,
+      -250
+    ],
+    [
+      -433,
+      214,
+      250
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      85,
+      40
+    ],
+    [
+      35,
+      85,
+      20
+    ],
+    [
+      35,
+      85,
+      -20
+    ],
+    [
+      0,
+      85,
+      -40
+    ],
+    [
+      -35,
+      85,
+      -20
+    ],
+    [
+      -35,
+      85,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "sydney-opera-house",
+      "name": "Sydney Opera House",
+      "category": "Performing Arts Center",
+      "yearBuilt": 1973,
+      "heightMeters": 65,
+      "lat": -33.8568,
+      "lon": 151.2153,
+      "altitude": 5,
+      "orbitRadius": 440,
+      "orbitAltitude": 215,
+      "lookAtHeight": 50,
+      "summary": "Jørn Utzon’s sculptural sail-vaulted UNESCO World Heritage masterpiece jutting into Sydney Harbour on Bennelong Point.",
+      "funFacts": [
+        "Its gleaming white roof shells are tiled with over one million Swedish ceramic tiles.",
+        "Every shell segment is sliced from the geometry of a single imaginary sphere."
+      ]
+    },
+    {
+      "id": "sydney-harbour-bridge",
+      "name": "Sydney Harbour Bridge",
+      "category": "Steel Arch Bridge",
+      "yearBuilt": 1932,
+      "heightMeters": 134,
+      "lat": -33.8523,
+      "lon": 151.2108,
+      "altitude": 5,
+      "orbitRadius": 560,
+      "orbitAltitude": 255,
+      "lookAtHeight": 90,
+      "summary": "Monumental steel through-arch bridge linking Sydney’s CBD and North Shore, affectionately nicknamed \"The Coathanger.\"",
+      "funFacts": [
+        "The tallest steel arch bridge in the world at 134 meters above the harbour.",
+        "Held together by roughly six million hand-driven steel rivets."
+      ]
+    },
+    {
+      "id": "sydney-tower-eye",
+      "name": "Sydney Tower Eye",
+      "category": "Observation Tower",
+      "yearBuilt": 1981,
+      "heightMeters": 309,
+      "lat": -33.8705,
+      "lon": 151.2089,
+      "altitude": 20,
+      "orbitRadius": 500,
+      "orbitAltitude": 300,
+      "lookAtHeight": 165,
+      "summary": "Golden-turreted observation needle rising 309 meters above central Sydney with a 360-degree glass Skywalk.",
+      "funFacts": [
+        "Stabilized by a 162-ton water tank tuned mass damper at the top of the turret.",
+        "Supported by 56 high-tensile steel cables anchoring the slender shaft."
+      ]
+    },
+    {
+      "id": "royal-botanic-garden-sydney",
+      "name": "Royal Botanic Garden Sydney",
+      "category": "Botanic Garden",
+      "yearBuilt": 1816,
+      "heightMeters": 20,
+      "lat": -33.8642,
+      "lon": 151.2166,
+      "altitude": 12,
+      "orbitRadius": 450,
+      "orbitAltitude": 210,
+      "lookAtHeight": 35,
+      "summary": "Lush 30-hectare harbourside garden curving around Farm Cove between the Opera House and Mrs Macquarie’s Point.",
+      "funFacts": [
+        "Australia’s oldest scientific institution, established in 1816.",
+        "Frames one of the most photographed skyline vistas of the Opera House and Harbour Bridge."
+      ]
+    }
+  ]
+}

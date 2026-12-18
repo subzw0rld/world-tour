@@ -1,0 +1,148 @@
+{
+  "id": "zurich",
+  "name": "Zurich",
+  "country": "Switzerland",
+  "featuredLandmarkId": "grossmunster",
+  "lat": 47.3701,
+  "lon": 8.5441,
+  "altitude": 412,
+  "tourDurationSec": 70,
+  "cameraPath": [
+    [
+      0,
+      220,
+      440
+    ],
+    [
+      381,
+      246,
+      220
+    ],
+    [
+      381,
+      194,
+      -220
+    ],
+    [
+      0,
+      220,
+      -440
+    ],
+    [
+      -381,
+      246,
+      -220
+    ],
+    [
+      -381,
+      194,
+      220
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      75,
+      40
+    ],
+    [
+      35,
+      75,
+      20
+    ],
+    [
+      35,
+      75,
+      -20
+    ],
+    [
+      0,
+      75,
+      -40
+    ],
+    [
+      -35,
+      75,
+      -20
+    ],
+    [
+      -35,
+      75,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "grossmunster",
+      "name": "Grossmünster",
+      "category": "Romanesque Church",
+      "yearBuilt": 1220,
+      "heightMeters": 62,
+      "lat": 47.3701,
+      "lon": 8.5441,
+      "altitude": 412,
+      "orbitRadius": 360,
+      "orbitAltitude": 195,
+      "lookAtHeight": 50,
+      "summary": "Twin-towered Romanesque church overlooking the Limmat River and Zurich’s historic Altstadt.",
+      "funFacts": [
+        "Legend credits Charlemagne with founding the church after his horse knelt at the site.",
+        "Its modern stained-glass windows were designed by artist Sigmar Polke."
+      ]
+    },
+    {
+      "id": "fraumunster",
+      "name": "Fraumünster Church",
+      "category": "Historic Church",
+      "yearBuilt": 853,
+      "heightMeters": 68,
+      "lat": 47.3698,
+      "lon": 8.5413,
+      "altitude": 408,
+      "orbitRadius": 340,
+      "orbitAltitude": 185,
+      "lookAtHeight": 48,
+      "summary": "Slender blue-spired former abbey church on the west bank of the Limmat, celebrated for its Marc Chagall choir windows.",
+      "funFacts": [
+        "Marc Chagall created its five vivid stained-glass windows at age 83.",
+        "Founded in 853 by King Louis the German for his daughter Hildegard."
+      ]
+    },
+    {
+      "id": "eth-zurich",
+      "name": "ETH Zurich Main Building",
+      "category": "University",
+      "yearBuilt": 1864,
+      "heightMeters": 45,
+      "lat": 47.3764,
+      "lon": 8.5476,
+      "altitude": 458,
+      "orbitRadius": 400,
+      "orbitAltitude": 205,
+      "lookAtHeight": 45,
+      "summary": "Neoclassical hillside campus designed by Gottfried Semper with the Polyterrasse overlooking Lake Zurich.",
+      "funFacts": [
+        "Counts Albert Einstein and over 20 Nobel laureates among its alumni and faculty.",
+        "Linked to the riverfront below by the historic 1889 Polybahn funicular."
+      ]
+    },
+    {
+      "id": "burkliplatz-lake",
+      "name": "Lake Zurich & Bürkliplatz",
+      "category": "Waterfront Promenade",
+      "yearBuilt": 1887,
+      "heightMeters": 15,
+      "lat": 47.3663,
+      "lon": 8.5414,
+      "altitude": 406,
+      "orbitRadius": 440,
+      "orbitAltitude": 200,
+      "lookAtHeight": 25,
+      "summary": "Scenic lakeside plaza framing the Quaibrücke bridge, historic paddle steamers, and distant snow-capped Alps.",
+      "funFacts": [
+        "Marks the southern terminus of Zurich’s famous Bahnhofstrasse.",
+        "Historic Belle Époque steamships still depart daily from its pier."
+      ]
+    }
+  ]
+}

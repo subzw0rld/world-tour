@@ -1,0 +1,148 @@
+{
+  "id": "london",
+  "name": "London",
+  "country": "United Kingdom",
+  "featuredLandmarkId": "big-ben",
+  "lat": 51.5007,
+  "lon": -0.1246,
+  "altitude": 15,
+  "tourDurationSec": 75,
+  "cameraPath": [
+    [
+      0,
+      250,
+      520
+    ],
+    [
+      450,
+      276,
+      260
+    ],
+    [
+      450,
+      224,
+      -260
+    ],
+    [
+      0,
+      250,
+      -520
+    ],
+    [
+      -450,
+      276,
+      -260
+    ],
+    [
+      -450,
+      224,
+      260
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      95,
+      40
+    ],
+    [
+      35,
+      95,
+      20
+    ],
+    [
+      35,
+      95,
+      -20
+    ],
+    [
+      0,
+      95,
+      -40
+    ],
+    [
+      -35,
+      95,
+      -20
+    ],
+    [
+      -35,
+      95,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "big-ben",
+      "name": "Elizabeth Tower (Big Ben)",
+      "category": "Clock Tower",
+      "yearBuilt": 1859,
+      "heightMeters": 96,
+      "lat": 51.5007,
+      "lon": -0.1246,
+      "altitude": 15,
+      "orbitRadius": 420,
+      "orbitAltitude": 215,
+      "lookAtHeight": 65,
+      "summary": "Gothic Revival clock tower at the north end of the Palace of Westminster overlooking the River Thames.",
+      "funFacts": [
+        "Big Ben is officially the nickname of the 13.7-ton Great Bell inside the tower.",
+        "Each of its four clock dials measures 7 meters in diameter."
+      ]
+    },
+    {
+      "id": "london-eye",
+      "name": "London Eye",
+      "category": "Observation Wheel",
+      "yearBuilt": 2000,
+      "heightMeters": 135,
+      "lat": 51.5033,
+      "lon": -0.1195,
+      "altitude": 12,
+      "orbitRadius": 420,
+      "orbitAltitude": 220,
+      "lookAtHeight": 80,
+      "summary": "Cantilevered observation wheel on the South Bank of the Thames offering panoramic views across central London.",
+      "funFacts": [
+        "Supported by an A-frame on one side only, making it a cantilevered wheel.",
+        "Its 32 sealed glass capsules represent London’s 32 boroughs."
+      ]
+    },
+    {
+      "id": "st-pauls-cathedral",
+      "name": "St Paul's Cathedral",
+      "category": "Cathedral",
+      "yearBuilt": 1710,
+      "heightMeters": 111,
+      "lat": 51.5138,
+      "lon": -0.0984,
+      "altitude": 20,
+      "orbitRadius": 400,
+      "orbitAltitude": 215,
+      "lookAtHeight": 75,
+      "summary": "Sir Christopher Wren's English Baroque masterpiece crowning Ludgate Hill with one of the world's largest cathedral domes.",
+      "funFacts": [
+        "Remained the tallest building in London from 1710 until 1963.",
+        "Its Whispering Gallery carries a whisper cleanly across the 34-meter dome."
+      ]
+    },
+    {
+      "id": "tower-bridge",
+      "name": "Tower Bridge",
+      "category": "Bascule Bridge",
+      "yearBuilt": 1894,
+      "heightMeters": 65,
+      "lat": 51.5055,
+      "lon": -0.0754,
+      "altitude": 10,
+      "orbitRadius": 440,
+      "orbitAltitude": 205,
+      "lookAtHeight": 45,
+      "summary": "Iconic Victorian twin-towered bascule and suspension bridge spanning the Thames beside the Tower of London.",
+      "funFacts": [
+        "Its twin bascules still lift roughly 800 times a year for river traffic.",
+        "High-level pedestrian walkways include glass floor panels 42 meters above the water."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "nice",
+  "name": "Nice",
+  "country": "France",
+  "featuredLandmarkId": "promenade-des-anglais",
+  "lat": 43.6947,
+  "lon": 7.2654,
+  "altitude": 8,
+  "tourDurationSec": 72,
+  "cameraPath": [
+    [0, 210, 480],
+    [820, 240, 220],
+    [1320, 260, -140],
+    [620, 230, -520],
+    [-680, 240, -760],
+    [-740, 200, 180]
+  ],
+  "lookAtPath": [
+    [0, 45, 0],
+    [540, 50, -80],
+    [1180, 95, -90],
+    [400, 40, -260],
+    [-820, 55, -880],
+    [0, 40, 0]
+  ],
+  "landmarks": [
+    {
+      "id": "promenade-des-anglais",
+      "name": "Promenade des Anglais",
+      "category": "Waterfront Boulevard",
+      "yearBuilt": 1824,
+      "heightMeters": 18,
+      "lat": 43.6947,
+      "lon": 7.2654,
+      "altitude": 8,
+      "orbitRadius": 460,
+      "orbitAltitude": 210,
+      "lookAtHeight": 35,
+      "summary": "Iconic palm-lined Mediterranean promenade curving seven kilometers along Nice's turquoise Baie des Anges.",
+      "funFacts": [
+        "Originally funded by English winter residents in the early 1820s.",
+        "Inscribed as part of Nice's UNESCO World Heritage Riviera winter resort ensemble in 2021."
+      ]
+    },
+    {
+      "id": "castle-hill-nice",
+      "name": "Castle Hill (Colline du Château)",
+      "category": "Hilltop Park",
+      "yearBuilt": 1828,
+      "heightMeters": 92,
+      "lat": 43.6956,
+      "lon": 7.2804,
+      "altitude": 92,
+      "orbitRadius": 420,
+      "orbitAltitude": 240,
+      "lookAtHeight": 75,
+      "summary": "Forested limestone promontory separating Old Nice from Port Lympia, crowned by panoramic terraces and an artificial waterfall.",
+      "funFacts": [
+        "Once held a medieval citadel dismantled by King Louis XIV in 1706.",
+        "Offers sweeping 360-degree views across the Baie des Anges and the Maritime Alps."
+      ]
+    },
+    {
+      "id": "place-massena",
+      "name": "Place Masséna",
+      "category": "Historic Square",
+      "yearBuilt": 1840,
+      "heightMeters": 24,
+      "lat": 43.6972,
+      "lon": 7.2702,
+      "altitude": 12,
+      "orbitRadius": 360,
+      "orbitAltitude": 185,
+      "lookAtHeight": 35,
+      "summary": "Grand neoclassical plaza framed by ochre-red arcades, checkerboard paving, and the bronze Apollo statue of Fontaine du Soleil.",
+      "funFacts": [
+        "Features Jaume Plensa's illuminated seated sculptures atop seven tall poles.",
+        "Serves as the centerpiece for the annual Nice Carnival parades."
+      ]
+    },
+    {
+      "id": "st-nicholas-cathedral",
+      "name": "St Nicholas Orthodox Cathedral",
+      "category": "Cathedral",
+      "yearBuilt": 1912,
+      "heightMeters": 50,
+      "lat": 43.7037,
+      "lon": 7.2539,
+      "altitude": 22,
+      "orbitRadius": 350,
+      "orbitAltitude": 185,
+      "lookAtHeight": 45,
+      "summary": "Colorful Russian Revival cathedral crowned by five glazed-tile onion domes, commissioned by Tsar Nicholas II.",
+      "funFacts": [
+        "The largest Eastern Orthodox cathedral in Western Europe.",
+        "Modeled after 16th-century Moscow churches using pink brick and glazed ceramics."
+      ]
+    }
+  ]
+}

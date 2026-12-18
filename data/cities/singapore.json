@@ -1,0 +1,148 @@
+{
+  "id": "singapore",
+  "name": "Singapore",
+  "country": "Singapore",
+  "featuredLandmarkId": "marina-bay-sands",
+  "lat": 1.2834,
+  "lon": 103.8607,
+  "altitude": 4,
+  "tourDurationSec": 75,
+  "cameraPath": [
+    [
+      0,
+      260,
+      520
+    ],
+    [
+      450,
+      286,
+      260
+    ],
+    [
+      450,
+      234,
+      -260
+    ],
+    [
+      0,
+      260,
+      -520
+    ],
+    [
+      -450,
+      286,
+      -260
+    ],
+    [
+      -450,
+      234,
+      260
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      115,
+      40
+    ],
+    [
+      35,
+      115,
+      20
+    ],
+    [
+      35,
+      115,
+      -20
+    ],
+    [
+      0,
+      115,
+      -40
+    ],
+    [
+      -35,
+      115,
+      -20
+    ],
+    [
+      -35,
+      115,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "marina-bay-sands",
+      "name": "Marina Bay Sands",
+      "category": "Architectural Icon",
+      "yearBuilt": 2010,
+      "heightMeters": 207,
+      "lat": 1.2834,
+      "lon": 103.8607,
+      "altitude": 4,
+      "orbitRadius": 500,
+      "orbitAltitude": 265,
+      "lookAtHeight": 120,
+      "summary": "Moshe Safdie’s three sloping 55-story hotel towers crowned by the cantilevered SkyPark and world’s highest infinity pool.",
+      "funFacts": [
+        "The 340-meter SkyPark is long enough to fit four and a half A380 airliners end to end.",
+        "Its rooftop infinity pool spans 146 meters, 57 stories above Marina Bay."
+      ]
+    },
+    {
+      "id": "gardens-by-the-bay",
+      "name": "Gardens by the Bay",
+      "category": "Futuristic Park",
+      "yearBuilt": 2012,
+      "heightMeters": 50,
+      "lat": 1.2816,
+      "lon": 103.8636,
+      "altitude": 4,
+      "orbitRadius": 460,
+      "orbitAltitude": 215,
+      "lookAtHeight": 50,
+      "summary": "101-hectare waterfront nature park famed for its towering solar-powered Supertrees and twin glass bio-domes.",
+      "funFacts": [
+        "The Flower Dome holds the Guinness record as the world’s largest glass greenhouse.",
+        "Supertrees harvest solar energy and collect rainwater to cool the conservatories."
+      ]
+    },
+    {
+      "id": "merlion-park",
+      "name": "Merlion Park & Marina Bay",
+      "category": "Waterfront Monument",
+      "yearBuilt": 1972,
+      "heightMeters": 9,
+      "lat": 1.2868,
+      "lon": 103.8545,
+      "altitude": 3,
+      "orbitRadius": 420,
+      "orbitAltitude": 195,
+      "lookAtHeight": 35,
+      "summary": "Iconic waterfront promenade where Singapore’s lion-headed, fish-bodied Merlion statue spouts water across Marina Bay.",
+      "funFacts": [
+        "The fish body recalls Singapore’s origin as a fishing village; the lion head honors Singapura (\"Lion City\").",
+        "Directly faces Marina Bay Sands and the lotus-shaped ArtScience Museum."
+      ]
+    },
+    {
+      "id": "singapore-flyer",
+      "name": "Singapore Flyer",
+      "category": "Observation Wheel",
+      "yearBuilt": 2008,
+      "heightMeters": 165,
+      "lat": 1.2893,
+      "lon": 103.8631,
+      "altitude": 4,
+      "orbitRadius": 460,
+      "orbitAltitude": 235,
+      "lookAtHeight": 95,
+      "summary": "Giant 165-meter observation wheel beside the Marina Bay street circuit offering sweeping views across Singapore Strait.",
+      "funFacts": [
+        "Each of its 28 air-conditioned glass capsules is the size of a city bus.",
+        "On clear days, riders can see parts of Malaysia and Indonesia across the strait."
+      ]
+    }
+  ]
+}

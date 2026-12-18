@@ -1,0 +1,148 @@
+{
+  "id": "miami",
+  "name": "Miami (Florida)",
+  "country": "United States",
+  "featuredLandmarkId": "brickell-skyline",
+  "lat": 25.7663,
+  "lon": -80.1892,
+  "altitude": 4,
+  "tourDurationSec": 74,
+  "cameraPath": [
+    [
+      0,
+      260,
+      540
+    ],
+    [
+      468,
+      286,
+      270
+    ],
+    [
+      468,
+      234,
+      -270
+    ],
+    [
+      0,
+      260,
+      -540
+    ],
+    [
+      -468,
+      286,
+      -270
+    ],
+    [
+      -468,
+      234,
+      270
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      110,
+      40
+    ],
+    [
+      35,
+      110,
+      20
+    ],
+    [
+      35,
+      110,
+      -20
+    ],
+    [
+      0,
+      110,
+      -40
+    ],
+    [
+      -35,
+      110,
+      -20
+    ],
+    [
+      -35,
+      110,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "brickell-skyline",
+      "name": "Brickell & Biscayne Bayfront",
+      "category": "Waterfront Skyline",
+      "yearBuilt": 2018,
+      "heightMeters": 265,
+      "lat": 25.7663,
+      "lon": -80.1892,
+      "altitude": 4,
+      "orbitRadius": 520,
+      "orbitAltitude": 265,
+      "lookAtHeight": 120,
+      "summary": "Gleaming glass skyscrapers lining the Miami River and turquoise Biscayne Bay in Florida’s international financial hub.",
+      "funFacts": [
+        "Home to Panorama Tower, the tallest skyscraper in Florida at 265 meters.",
+        "Linked to the triangular residential island of Brickell Key by a scenic bay bridge."
+      ]
+    },
+    {
+      "id": "freedom-tower-miami",
+      "name": "Freedom Tower & Bayfront",
+      "category": "Historic Tower",
+      "yearBuilt": 1925,
+      "heightMeters": 78,
+      "lat": 25.7798,
+      "lon": -80.1896,
+      "altitude": 4,
+      "orbitRadius": 400,
+      "orbitAltitude": 205,
+      "lookAtHeight": 55,
+      "summary": "Mediterranean Revival landmark modeled after Seville’s Giralda bell tower overlooking Biscayne Boulevard.",
+      "funFacts": [
+        "Known as the \"Ellis Island of the South\" for welcoming Cuban refugees in the 1960s.",
+        "Designated a U.S. National Historic Landmark in 2008."
+      ]
+    },
+    {
+      "id": "perez-art-museum",
+      "name": "Pérez Art Museum & Museum Park",
+      "category": "Waterfront Museum",
+      "yearBuilt": 2013,
+      "heightMeters": 24,
+      "lat": 25.7859,
+      "lon": -80.1864,
+      "altitude": 4,
+      "orbitRadius": 420,
+      "orbitAltitude": 195,
+      "lookAtHeight": 35,
+      "summary": "Breezy cantilevered concrete museum by Herzog & de Meuron hung with lush subtropical vertical gardens beside Biscayne Bay.",
+      "funFacts": [
+        "Designed to withstand hurricane-force winds and storm surge along the bayfront.",
+        "Sits beside the Frost Museum of Science and its spherical planetarium dome."
+      ]
+    },
+    {
+      "id": "south-beach-miami",
+      "name": "South Beach & Art Deco District",
+      "category": "Coastal District",
+      "yearBuilt": 1936,
+      "heightMeters": 28,
+      "lat": 25.7826,
+      "lon": -80.1304,
+      "altitude": 3,
+      "orbitRadius": 480,
+      "orbitAltitude": 205,
+      "lookAtHeight": 30,
+      "summary": "Pastel-hued Ocean Drive Art Deco hotels framing palm-fringed Lummus Park and the Atlantic surf.",
+      "funFacts": [
+        "Contains the world’s largest concentration of 1920s–1940s Streamline Moderne architecture.",
+        "Over 800 historic buildings are preserved within a single square mile."
+      ]
+    }
+  ]
+}

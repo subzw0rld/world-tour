@@ -1,0 +1,148 @@
+{
+  "id": "rome",
+  "name": "Rome",
+  "country": "Italy",
+  "featuredLandmarkId": "colosseum",
+  "lat": 41.8902,
+  "lon": 12.4922,
+  "altitude": 22,
+  "tourDurationSec": 75,
+  "cameraPath": [
+    [
+      0,
+      230,
+      460
+    ],
+    [
+      398,
+      256,
+      230
+    ],
+    [
+      398,
+      204,
+      -230
+    ],
+    [
+      0,
+      230,
+      -460
+    ],
+    [
+      -398,
+      256,
+      -230
+    ],
+    [
+      -398,
+      204,
+      230
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      80,
+      40
+    ],
+    [
+      35,
+      80,
+      20
+    ],
+    [
+      35,
+      80,
+      -20
+    ],
+    [
+      0,
+      80,
+      -40
+    ],
+    [
+      -35,
+      80,
+      -20
+    ],
+    [
+      -35,
+      80,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "colosseum",
+      "name": "Colosseum",
+      "category": "Ancient Amphitheater",
+      "yearBuilt": 80,
+      "heightMeters": 48,
+      "lat": 41.8902,
+      "lon": 12.4922,
+      "altitude": 22,
+      "orbitRadius": 420,
+      "orbitAltitude": 210,
+      "lookAtHeight": 45,
+      "summary": "Iconic travertine and brick Flavian Amphitheatre in the heart of ancient Rome, the largest ever built.",
+      "funFacts": [
+        "Could seat up to 50,000 spectators across 80 numbered entrance arches.",
+        "Featured a retractable canvas awning called the velarium operated by Roman sailors."
+      ]
+    },
+    {
+      "id": "st-peters-basilica",
+      "name": "St. Peter's Basilica",
+      "category": "Basilica",
+      "yearBuilt": 1626,
+      "heightMeters": 136,
+      "lat": 41.9022,
+      "lon": 12.4539,
+      "altitude": 25,
+      "orbitRadius": 480,
+      "orbitAltitude": 245,
+      "lookAtHeight": 90,
+      "summary": "Renaissance masterpiece crowned by Michelangelo’s soaring dome and embraced by Bernini’s elliptical colonnade.",
+      "funFacts": [
+        "Its dome rises 136.5 meters, making it the tallest dome in the world.",
+        "Took 120 years to complete with contributions from Bramante, Raphael, Michelangelo, and Bernini."
+      ]
+    },
+    {
+      "id": "pantheon-rome",
+      "name": "Pantheon",
+      "category": "Ancient Temple",
+      "yearBuilt": 125,
+      "heightMeters": 43,
+      "lat": 41.8986,
+      "lon": 12.4769,
+      "altitude": 18,
+      "orbitRadius": 340,
+      "orbitAltitude": 185,
+      "lookAtHeight": 40,
+      "summary": "Best-preserved monument of ancient Rome, famed for its coffered unreinforced concrete dome and open oculus.",
+      "funFacts": [
+        "Its 43.3-meter dome remains the largest unreinforced solid concrete dome on Earth.",
+        "The 8.2-meter central oculus is its sole source of natural daylight."
+      ]
+    },
+    {
+      "id": "trevi-fountain",
+      "name": "Trevi Fountain",
+      "category": "Baroque Fountain",
+      "yearBuilt": 1762,
+      "heightMeters": 26,
+      "lat": 41.9009,
+      "lon": 12.4833,
+      "altitude": 20,
+      "orbitRadius": 300,
+      "orbitAltitude": 165,
+      "lookAtHeight": 30,
+      "summary": "Theatrical Baroque fountain sculpted into the facade of Palazzo Poli at the terminus of the ancient Aqua Virgo aqueduct.",
+      "funFacts": [
+        "Recycles roughly 2.8 million cubic feet of water every day.",
+        "Over €1 million in tossed coins is collected annually for local charities."
+      ]
+    }
+  ]
+}

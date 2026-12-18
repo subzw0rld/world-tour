@@ -1,0 +1,100 @@
+{
+  "id": "lyon",
+  "name": "Lyon",
+  "country": "France",
+  "featuredLandmarkId": "notre-dame-de-fourviere",
+  "lat": 45.7623,
+  "lon": 4.8226,
+  "altitude": 287,
+  "tourDurationSec": 75,
+  "cameraPath": [
+    [0, 220, 440],
+    [760, 210, 320],
+    [1680, 280, -80],
+    [1220, 250, -480],
+    [220, 240, 1400],
+    [-460, 220, 260]
+  ],
+  "lookAtPath": [
+    [0, 75, 0],
+    [680, 30, 420],
+    [2200, 95, 120],
+    [820, 40, 260],
+    [-220, 30, 2800],
+    [0, 70, 0]
+  ],
+  "landmarks": [
+    {
+      "id": "notre-dame-de-fourviere",
+      "name": "Basilica of Notre-Dame de Fourvière",
+      "category": "Basilica",
+      "yearBuilt": 1896,
+      "heightMeters": 48,
+      "lat": 45.7623,
+      "lon": 4.8226,
+      "altitude": 287,
+      "orbitRadius": 400,
+      "orbitAltitude": 210,
+      "lookAtHeight": 65,
+      "summary": "Ornate white-marble hilltop basilica crowning Fourvière Hill above the Saône River, blending Byzantine and Romanesque styles.",
+      "funFacts": [
+        "Built on the ancient Roman forum site of Lugdunum.",
+        "Illuminated dramatically each December during Lyon's Fête des Lumières."
+      ]
+    },
+    {
+      "id": "place-bellecour",
+      "name": "Place Bellecour",
+      "category": "Historic Square",
+      "yearBuilt": 1713,
+      "heightMeters": 22,
+      "lat": 45.7578,
+      "lon": 4.8322,
+      "altitude": 170,
+      "orbitRadius": 440,
+      "orbitAltitude": 210,
+      "lookAtHeight": 35,
+      "summary": "Vast terracotta-gravel pedestrian square on Lyon's Presqu'île peninsula, anchored by an equestrian statue of Louis XIV.",
+      "funFacts": [
+        "Covers 6.2 hectares, making it one of the largest open squares in Europe.",
+        "Serves as kilometer zero for all roads radiating from Lyon."
+      ]
+    },
+    {
+      "id": "tour-part-dieu",
+      "name": "Tour Part-Dieu",
+      "category": "Skyscraper",
+      "yearBuilt": 1977,
+      "heightMeters": 165,
+      "lat": 45.7611,
+      "lon": 4.8535,
+      "altitude": 172,
+      "orbitRadius": 450,
+      "orbitAltitude": 260,
+      "lookAtHeight": 110,
+      "summary": "Cylindrical 42-story business tower topped by a 23-meter glass pyramid, affectionately nicknamed 'Le Crayon' (The Pencil).",
+      "funFacts": [
+        "Designed by Araldo Cossutta and once housed the tallest hotel floors in Europe.",
+        "Anchors Lyon's modern Part-Dieu business district east of the Rhône."
+      ]
+    },
+    {
+      "id": "musee-des-confluences",
+      "name": "Musée des Confluences",
+      "category": "Science Museum",
+      "yearBuilt": 2014,
+      "heightMeters": 44,
+      "lat": 45.7329,
+      "lon": 4.8183,
+      "altitude": 168,
+      "orbitRadius": 420,
+      "orbitAltitude": 200,
+      "lookAtHeight": 45,
+      "summary": "Futuristic deconstructivist steel-and-glass museum poised at the exact meeting point of the Rhône and Saône rivers.",
+      "funFacts": [
+        "Designed by Coop Himmelb(l)au as a floating 'Crystal' and 'Cloud'.",
+        "Holds more than 2.2 million natural history and anthropology specimens."
+      ]
+    }
+  ]
+}

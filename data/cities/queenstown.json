@@ -1,0 +1,148 @@
+{
+  "id": "queenstown",
+  "name": "Queenstown",
+  "country": "New Zealand",
+  "featuredLandmarkId": "skyline-bobs-peak",
+  "lat": -45.0279,
+  "lon": 168.6534,
+  "altitude": 760,
+  "tourDurationSec": 72,
+  "cameraPath": [
+    [
+      0,
+      240,
+      500
+    ],
+    [
+      433,
+      266,
+      250
+    ],
+    [
+      433,
+      214,
+      -250
+    ],
+    [
+      0,
+      240,
+      -500
+    ],
+    [
+      -433,
+      266,
+      -250
+    ],
+    [
+      -433,
+      214,
+      250
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      75,
+      40
+    ],
+    [
+      35,
+      75,
+      20
+    ],
+    [
+      35,
+      75,
+      -20
+    ],
+    [
+      0,
+      75,
+      -40
+    ],
+    [
+      -35,
+      75,
+      -20
+    ],
+    [
+      -35,
+      75,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "skyline-bobs-peak",
+      "name": "Skyline Gondola & Bob's Peak",
+      "category": "Alpine Overlook",
+      "yearBuilt": 1967,
+      "heightMeters": 450,
+      "lat": -45.0279,
+      "lon": 168.6534,
+      "altitude": 760,
+      "orbitRadius": 460,
+      "orbitAltitude": 225,
+      "lookAtHeight": 45,
+      "summary": "Steepest cable car lift in the Southern Hemisphere ascending Bob’s Peak for breathtaking vistas of Lake Wakatipu and The Remarkables.",
+      "funFacts": [
+        "Climbs 450 vertical meters above Queenstown Bay at a 37-degree incline.",
+        "Topped by a panoramic viewing deck and downhill mountain luge tracks."
+      ]
+    },
+    {
+      "id": "queenstown-gardens",
+      "name": "Queenstown Gardens",
+      "category": "Lakeside Peninsula",
+      "yearBuilt": 1867,
+      "heightMeters": 25,
+      "lat": -45.0352,
+      "lon": 168.6656,
+      "altitude": 315,
+      "orbitRadius": 440,
+      "orbitAltitude": 210,
+      "lookAtHeight": 30,
+      "summary": "Forested botanical peninsula projecting into deep-blue Lake Wakatipu, lined with Douglas firs, roses, and shoreline trails.",
+      "funFacts": [
+        "Planted in 1867 just five years after Queenstown’s gold rush began.",
+        "Home to a beloved 18-hole lakeside frisbee golf course."
+      ]
+    },
+    {
+      "id": "steamer-wharf-queenstown",
+      "name": "Steamer Wharf & Queenstown Bay",
+      "category": "Alpine Waterfront",
+      "yearBuilt": 1863,
+      "heightMeters": 15,
+      "lat": -45.0329,
+      "lon": 168.6584,
+      "altitude": 310,
+      "orbitRadius": 420,
+      "orbitAltitude": 195,
+      "lookAtHeight": 25,
+      "summary": "Vibrant glacial lakefront promenade and home berth of the 1912 coal-fired steamship TSS Earnslaw.",
+      "funFacts": [
+        "Lake Wakatipu’s water level rhythmically rises and falls by 12 cm every 27 minutes due to a seiche wave.",
+        "TSS Earnslaw is the oldest passenger-carrying coal-fired steamship in the Southern Hemisphere."
+      ]
+    },
+    {
+      "id": "kelvin-peninsula",
+      "name": "Kelvin Heights Peninsula",
+      "category": "Alpine Headland",
+      "yearBuilt": 1975,
+      "heightMeters": 40,
+      "lat": -45.0398,
+      "lon": 168.6869,
+      "altitude": 325,
+      "orbitRadius": 480,
+      "orbitAltitude": 220,
+      "lookAtHeight": 35,
+      "summary": "Sun-drenched headland jutting across Frankton Arm with dramatic front-row views of the jagged Remarkables mountain range.",
+      "funFacts": [
+        "Its lakeside golf course is framed on three sides by glacial waters.",
+        "Linked to downtown Queenstown by scenic water taxis across the bay."
+      ]
+    }
+  ]
+}

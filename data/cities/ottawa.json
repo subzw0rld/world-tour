@@ -1,0 +1,148 @@
+{
+  "id": "ottawa",
+  "name": "Ottawa",
+  "country": "Canada",
+  "featuredLandmarkId": "parliament-hill",
+  "lat": 45.4236,
+  "lon": -75.7009,
+  "altitude": 80,
+  "tourDurationSec": 72,
+  "cameraPath": [
+    [
+      0,
+      225,
+      460
+    ],
+    [
+      398,
+      251,
+      230
+    ],
+    [
+      398,
+      199,
+      -230
+    ],
+    [
+      0,
+      225,
+      -460
+    ],
+    [
+      -398,
+      251,
+      -230
+    ],
+    [
+      -398,
+      199,
+      230
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      75,
+      40
+    ],
+    [
+      35,
+      75,
+      20
+    ],
+    [
+      35,
+      75,
+      -20
+    ],
+    [
+      0,
+      75,
+      -40
+    ],
+    [
+      -35,
+      75,
+      -20
+    ],
+    [
+      -35,
+      75,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "parliament-hill",
+      "name": "Parliament Hill & Peace Tower",
+      "category": "Government Landmark",
+      "yearBuilt": 1927,
+      "heightMeters": 92,
+      "lat": 45.4236,
+      "lon": -75.7009,
+      "altitude": 80,
+      "orbitRadius": 420,
+      "orbitAltitude": 215,
+      "lookAtHeight": 65,
+      "summary": "Neo-Gothic sandstone legislative complex perched on a dramatic bluff above the Ottawa River, anchored by the Peace Tower.",
+      "funFacts": [
+        "The Peace Tower carillon features 53 bronze bells weighing over 54 tons combined.",
+        "Its copper roofs oxidized naturally into their signature verdigris green."
+      ]
+    },
+    {
+      "id": "chateau-laurier",
+      "name": "Fairmont Château Laurier",
+      "category": "Historic Hotel",
+      "yearBuilt": 1912,
+      "heightMeters": 48,
+      "lat": 45.4255,
+      "lon": -75.6951,
+      "altitude": 68,
+      "orbitRadius": 360,
+      "orbitAltitude": 190,
+      "lookAtHeight": 45,
+      "summary": "French Gothic Revival château hotel with steeply pitched copper turrets overlooking the Rideau Canal locks.",
+      "funFacts": [
+        "Modeled after the grand châteaux of France’s Loire Valley.",
+        "Acclaimed portrait photographer Yousuf Karsh kept his studio here for decades."
+      ]
+    },
+    {
+      "id": "rideau-canal-locks",
+      "name": "Rideau Canal Ottawa Locks",
+      "category": "Historic Canal",
+      "yearBuilt": 1832,
+      "heightMeters": 24,
+      "lat": 45.4262,
+      "lon": -75.6976,
+      "altitude": 50,
+      "orbitRadius": 350,
+      "orbitAltitude": 180,
+      "lookAtHeight": 30,
+      "summary": "Eight hand-cranked stone staircase locks descending 24 meters between Parliament Hill and the Ottawa River.",
+      "funFacts": [
+        "Oldest continuously operated canal system in North America and a UNESCO World Heritage Site.",
+        "Freezes every winter to form the world’s largest naturally frozen skating rink."
+      ]
+    },
+    {
+      "id": "national-gallery-canada",
+      "name": "National Gallery of Canada",
+      "category": "Art Museum",
+      "yearBuilt": 1988,
+      "heightMeters": 43,
+      "lat": 45.4295,
+      "lon": -75.6989,
+      "altitude": 65,
+      "orbitRadius": 380,
+      "orbitAltitude": 195,
+      "lookAtHeight": 40,
+      "summary": "Luminous glass-and-granite museum by Moshe Safdie whose crystal Great Hall echoes the Library of Parliament.",
+      "funFacts": [
+        "Guarded outside by Louise Bourgeois’s towering 9-meter bronze spider sculpture, Maman.",
+        "Houses the world’s most comprehensive collection of Canadian and Indigenous art."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "venice",
+  "name": "Venice",
+  "country": "Italy",
+  "featuredLandmarkId": "st-marks-basilica",
+  "lat": 45.4345,
+  "lon": 12.3397,
+  "altitude": 2,
+  "tourDurationSec": 70,
+  "cameraPath": [
+    [
+      0,
+      210,
+      420
+    ],
+    [
+      364,
+      236,
+      210
+    ],
+    [
+      364,
+      184,
+      -210
+    ],
+    [
+      0,
+      210,
+      -420
+    ],
+    [
+      -364,
+      236,
+      -210
+    ],
+    [
+      -364,
+      184,
+      210
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      70,
+      40
+    ],
+    [
+      35,
+      70,
+      20
+    ],
+    [
+      35,
+      70,
+      -20
+    ],
+    [
+      0,
+      70,
+      -40
+    ],
+    [
+      -35,
+      70,
+      -20
+    ],
+    [
+      -35,
+      70,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "st-marks-basilica",
+      "name": "St. Mark's Basilica & Campanile",
+      "category": "Basilica & Bell Tower",
+      "yearBuilt": 1092,
+      "heightMeters": 99,
+      "lat": 45.4345,
+      "lon": 12.3397,
+      "altitude": 2,
+      "orbitRadius": 380,
+      "orbitAltitude": 200,
+      "lookAtHeight": 65,
+      "summary": "Five-domed Italo-Byzantine cathedral and towering brick campanile anchoring Venice’s marble-paved Piazza San Marco.",
+      "funFacts": [
+        "Over 8,000 square meters of gilded mosaics shimmer across its interior vaults.",
+        "The 98.6-meter campanile once doubled as a lighthouse for lagoon ships."
+      ]
+    },
+    {
+      "id": "doges-palace",
+      "name": "Doge's Palace",
+      "category": "Gothic Palace",
+      "yearBuilt": 1424,
+      "heightMeters": 30,
+      "lat": 45.4337,
+      "lon": 12.3404,
+      "altitude": 2,
+      "orbitRadius": 350,
+      "orbitAltitude": 185,
+      "lookAtHeight": 35,
+      "summary": "Pink-and-white Venetian Gothic palace overlooking St. Mark’s Basin, former seat of the Venetian Republic.",
+      "funFacts": [
+        "Connected to the historic prison across Rio di Palazzo by the Bridge of Sighs.",
+        "Its delicate lacy lower colonnades appear to float the heavier marble facade above."
+      ]
+    },
+    {
+      "id": "rialto-bridge",
+      "name": "Rialto Bridge",
+      "category": "Stone Arch Bridge",
+      "yearBuilt": 1591,
+      "heightMeters": 12,
+      "lat": 45.438,
+      "lon": 12.3359,
+      "altitude": 2,
+      "orbitRadius": 320,
+      "orbitAltitude": 165,
+      "lookAtHeight": 22,
+      "summary": "Oldest of the four bridges spanning the Grand Canal, carrying twin arcades of shops across a single bold stone arch.",
+      "funFacts": [
+        "Supported by roughly 12,000 wooden pilings driven deep into the lagoon clay.",
+        "Remained the only foot crossing over the Grand Canal for more than 260 years."
+      ]
+    },
+    {
+      "id": "santa-maria-della-salute",
+      "name": "Basilica di Santa Maria della Salute",
+      "category": "Baroque Basilica",
+      "yearBuilt": 1687,
+      "heightMeters": 60,
+      "lat": 45.4307,
+      "lon": 12.3347,
+      "altitude": 2,
+      "orbitRadius": 380,
+      "orbitAltitude": 195,
+      "lookAtHeight": 50,
+      "summary": "Octagonal white-limestone Baroque basilica poised dramatically at the Punta della Dogana entrance to the Grand Canal.",
+      "funFacts": [
+        "Built atop more than one million timber piles driven into the lagoon floor.",
+        "Commissioned as a votive offering after Venice survived the 1630 plague."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "boston",
+  "name": "Boston (Massachusetts)",
+  "country": "United States",
+  "featuredLandmarkId": "prudential-tower",
+  "lat": 42.3472,
+  "lon": -71.0825,
+  "altitude": 10,
+  "tourDurationSec": 74,
+  "cameraPath": [
+    [
+      0,
+      270,
+      520
+    ],
+    [
+      450,
+      296,
+      260
+    ],
+    [
+      450,
+      244,
+      -260
+    ],
+    [
+      0,
+      270,
+      -520
+    ],
+    [
+      -450,
+      296,
+      -260
+    ],
+    [
+      -450,
+      244,
+      260
+    ]
+  ],
+  "lookAtPath": [
+    [
+      0,
+      120,
+      40
+    ],
+    [
+      35,
+      120,
+      20
+    ],
+    [
+      35,
+      120,
+      -20
+    ],
+    [
+      0,
+      120,
+      -40
+    ],
+    [
+      -35,
+      120,
+      -20
+    ],
+    [
+      -35,
+      120,
+      20
+    ]
+  ],
+  "landmarks": [
+    {
+      "id": "prudential-tower",
+      "name": "Prudential Tower",
+      "category": "Skyscraper",
+      "yearBuilt": 1964,
+      "heightMeters": 228,
+      "lat": 42.3472,
+      "lon": -71.0825,
+      "altitude": 10,
+      "orbitRadius": 480,
+      "orbitAltitude": 270,
+      "lookAtHeight": 130,
+      "summary": "Iconic 52-story International Style tower anchoring Boston’s Back Bay skyline beside the glass-sheathed 200 Clarendon.",
+      "funFacts": [
+        "Its 50th-floor View Boston observatory offers 360-degree panoramas to the Atlantic.",
+        "When completed in 1964, it was the tallest building in the world outside New York."
+      ]
+    },
+    {
+      "id": "boston-common",
+      "name": "Boston Common & State House",
+      "category": "Historic Park",
+      "yearBuilt": 1634,
+      "heightMeters": 48,
+      "lat": 42.3551,
+      "lon": -71.0656,
+      "altitude": 25,
+      "orbitRadius": 440,
+      "orbitAltitude": 210,
+      "lookAtHeight": 45,
+      "summary": "America’s oldest public park crowned on Beacon Hill by the gilded dome of the Massachusetts State House.",
+      "funFacts": [
+        "Marks the official starting point of Boston’s 2.5-mile Freedom Trail.",
+        "The State House dome was originally sheathed in copper by Paul Revere’s foundry."
+      ]
+    },
+    {
+      "id": "fenway-park",
+      "name": "Fenway Park",
+      "category": "Ballpark",
+      "yearBuilt": 1912,
+      "heightMeters": 30,
+      "lat": 42.3467,
+      "lon": -71.0972,
+      "altitude": 8,
+      "orbitRadius": 400,
+      "orbitAltitude": 200,
+      "lookAtHeight": 35,
+      "summary": "Beloved historic home of the Boston Red Sox, famed for its towering left-field Green Monster wall.",
+      "funFacts": [
+        "The oldest active Major League Baseball ballpark in the United States.",
+        "Its manual left-field scoreboard is still updated by hand during games."
+      ]
+    },
+    {
+      "id": "zakim-bridge",
+      "name": "Zakim Bunker Hill Bridge",
+      "category": "Cable-Stayed Bridge",
+      "yearBuilt": 2003,
+      "heightMeters": 82,
+      "lat": 42.3688,
+      "lon": -71.0631,
+      "altitude": 6,
+      "orbitRadius": 450,
+      "orbitAltitude": 215,
+      "lookAtHeight": 55,
+      "summary": "Distinctive asymmetrical cable-stayed bridge crossing the Charles River with twin towers echoing the Bunker Hill Monument.",
+      "funFacts": [
+        "One of the widest cable-stayed bridges in the world, carrying ten traffic lanes.",
+        "Served as the signature centerpiece of Boston’s Big Dig infrastructure project."
+      ]
+    }
+  ]
+}

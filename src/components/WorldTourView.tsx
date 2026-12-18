@@ -1,5 +1,6 @@
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Home } from 'lucide-react';
 import * as THREE from 'three';
 import {
   fetchCityData,
@@ -706,14 +707,15 @@ export function WorldTourView() {
       </div>
 
       {/* Top HUD Bar */}
-      <header className="pointer-events-none fixed inset-x-[18px] top-[18px] z-10 flex flex-wrap items-center justify-between gap-3">
-        <div className="pointer-events-auto flex flex-wrap items-center gap-2.5 rounded-lg border border-sky-400/30 bg-[rgba(5,11,22,0.86)] px-3.5 py-2 shadow-[0_8px_28px_rgba(0,0,0,0.35)] backdrop-blur-xl">
+      <header className="pointer-events-none fixed inset-x-4 top-4 z-10 flex flex-nowrap items-center justify-between gap-2">
+        <div className="pointer-events-auto flex min-w-0 flex-nowrap items-center gap-2 rounded-lg border border-sky-400/30 bg-[rgba(5,11,22,0.86)] px-2.5 py-1.5 shadow-[0_8px_28px_rgba(0,0,0,0.35)] backdrop-blur-xl">
           <Link
             to="/"
+            aria-label="Back to all cities"
             title="Back to all cities"
-            className="mr-0.5 whitespace-nowrap border-r border-sky-400/30 pr-3 font-mono text-[11px] font-bold tracking-[0.14em] text-sky-300 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400/60"
+            className="grid h-8 w-8 shrink-0 place-items-center rounded-md border border-sky-400/25 bg-sky-400/10 text-sky-300 transition-colors hover:border-sky-400/60 hover:bg-sky-400/20 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400/60"
           >
-            WORLD TOUR // 3D
+            <Home className="size-4" />
           </Link>
 
           {/* Categorized City Select (shadcn/ui) */}
@@ -721,7 +723,7 @@ export function WorldTourView() {
             value={activeCity?.id ?? cityId ?? ''}
             onValueChange={handleCityChange}
           >
-            <SelectTrigger aria-label="Select city" className="min-w-[175px]">
+            <SelectTrigger aria-label="Select city" className="h-8 w-[140px] min-w-0 lg:w-[165px]">
               <SelectValue placeholder="Select city" />
             </SelectTrigger>
             <SelectContent>
@@ -747,7 +749,7 @@ export function WorldTourView() {
             onValueChange={handleLandmarkChange}
             disabled={!activeCity}
           >
-            <SelectTrigger aria-label="Select landmark" className="min-w-[205px]">
+            <SelectTrigger aria-label="Select landmark" className="h-8 w-[180px] min-w-0 lg:w-[220px]">
               <SelectValue placeholder="Select landmark" />
             </SelectTrigger>
             <SelectContent>
@@ -772,6 +774,7 @@ export function WorldTourView() {
           {/* Action Buttons (shadcn/ui) */}
           <Button
             type="button"
+            size="sm"
             variant={cameraMode === 'flythrough' ? 'default' : 'hud'}
             onClick={() => handleModeChange('flythrough')}
           >
@@ -779,6 +782,7 @@ export function WorldTourView() {
           </Button>
           <Button
             type="button"
+            size="sm"
             variant={cameraMode === 'orbit' ? 'default' : 'hud'}
             onClick={() => handleModeChange('orbit')}
           >
@@ -786,6 +790,7 @@ export function WorldTourView() {
           </Button>
           <Button
             type="button"
+            size="sm"
             variant="hud"
             disabled={cameraMode !== 'flythrough'}
             onClick={handleTogglePause}
@@ -794,6 +799,7 @@ export function WorldTourView() {
           </Button>
           <Button
             type="button"
+            size="sm"
             variant={dialogOpen ? 'default' : 'hud'}
             disabled={!activeLandmark}
             onClick={handleToggleIntel}
@@ -801,20 +807,14 @@ export function WorldTourView() {
             Intel
           </Button>
         </div>
-
-        {/* Telemetry Metrics */}
-        <div className="pointer-events-auto flex items-center gap-4 rounded-lg border border-sky-400/30 bg-[rgba(5,11,22,0.86)] px-3.5 py-[9px] font-mono text-[11px] tracking-[0.06em] text-sky-300/80 tabular-nums shadow-[0_8px_28px_rgba(0,0,0,0.35)] backdrop-blur-xl">
-          <span>
-            ALT <strong className="ml-1 font-semibold text-sky-50">{telemetry.altitude} m</strong>
-          </span>
-          <span>
-            TILES{' '}
-            <strong className="ml-1 font-semibold text-sky-50">
-              {telemetry.visibleTiles} visible
-            </strong>
-          </span>
-        </div>
       </header>
+
+      {/* Altitude Telemetry */}
+      <div className="pointer-events-none fixed left-4 top-[72px] z-10 flex items-center rounded-lg border border-sky-400/30 bg-[rgba(5,11,22,0.86)] px-3 py-1.5 font-mono text-[11px] tracking-[0.06em] text-sky-300/80 tabular-nums shadow-[0_8px_28px_rgba(0,0,0,0.35)] backdrop-blur-xl">
+        <span>
+          ALT <strong className="ml-1 font-semibold text-sky-50">{telemetry.altitude} m</strong>
+        </span>
+      </div>
 
       {/* Error / Warning Banner */}
       {bannerMessage && (
@@ -917,7 +917,7 @@ export function WorldTourView() {
           showOverlay={false}
           hideDefaultClose
           onInteractOutside={(e) => e.preventDefault()}
-          className="jarvis-dialog-panel right-[18px] top-[78px] w-[min(370px,calc(100vw-36px))] rounded-[2px] px-[22px] pb-[18px] pt-5"
+          className="jarvis-dialog-panel right-4 top-[72px] max-h-[calc(100vh-88px)] w-[min(350px,calc(100vw-32px))] overflow-y-auto rounded-[2px] px-5 pb-4 pt-4"
         >
           <div className="jarvis-corner tl" aria-hidden="true" />
           <div className="jarvis-corner tr" aria-hidden="true" />
@@ -997,17 +997,6 @@ export function WorldTourView() {
       <div className="pointer-events-none fixed bottom-4 left-4 z-10 rounded-md border border-sky-400/25 bg-[rgba(5,11,22,0.82)] px-3 py-1.5 text-[11px] text-sky-300/80 backdrop-blur-md">
         Drag to orbit &bull; Scroll to zoom &bull; WASD / Q / E to fly (Shift boost)
       </div>
-
-      {/* Live 3D Tiles Attribution Badge */}
-      <footer
-        aria-live="polite"
-        className="fixed bottom-4 right-4 z-10 flex max-w-[min(56vw,540px)] items-center gap-2 rounded-md border border-sky-400/25 bg-[rgba(5,11,22,0.82)] px-3 py-1.5 text-[11px] text-sky-200/85 backdrop-blur-md"
-      >
-        {telemetry.logoUrl && (
-          <img src={telemetry.logoUrl} alt="Google" className="h-4 w-auto" />
-        )}
-        <span className="truncate">{telemetry.attributionText}</span>
-      </footer>
     </>
   );
 }

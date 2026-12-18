@@ -15,6 +15,7 @@ import { buildEcefToLocalYUpMatrix, geoToLocalYUp } from '@/geoFrame';
 import { LandmarkHighlight } from '@/landmarkHighlight';
 import { TilesManager } from '@/tilesManager';
 import { JarvisOrb } from '@/components/JarvisOrb';
+import { TouchJoystick } from '@/components/TouchJoystick';
 import { Button } from '@/components/ui/button';
 import {
   Dialog,
@@ -121,6 +122,21 @@ export function WorldTourView() {
 
   // Mutable engine refs (zero re-render overhead inside requestAnimationFrame)
   const viewportRef = useRef<HTMLDivElement | null>(null);
+  const [isTouchDevice] = useState<boolean>(() => {
+    if (typeof window === 'undefined') return false;
+    return (
+      window.matchMedia('(pointer: coarse)').matches ||
+      navigator.maxTouchPoints > 0
+    );
+  });
+
+  const handleJoystickChange = useCallback(
+    (x: number, y: number, altitude: number) => {
+      cameraControllerRef.current?.setJoystickInput(x, y, altitude);
+    },
+    [],
+  );
+
   const cameraControllerRef = useRef<FlythroughCameraController | null>(null);
   const tilesManagerRef = useRef<TilesManager | null>(null);
   const landmarkHighlightRef = useRef<LandmarkHighlight | null>(null);
@@ -993,10 +1009,14 @@ export function WorldTourView() {
         </DialogContent>
       </Dialog>
 
-      {/* Bottom Controls Hint */}
-      <div className="pointer-events-none fixed bottom-4 left-4 z-10 rounded-md border border-sky-400/25 bg-[rgba(5,11,22,0.82)] px-3 py-1.5 text-[11px] text-sky-300/80 backdrop-blur-md">
-        Drag to orbit &bull; Scroll to zoom &bull; WASD / Q / E to fly (Shift boost)
-      </div>
+      {/* Bottom-left: Touch Joystick on iPad/touch, Keyboard Hint on Desktop */}
+      {isTouchDevice ? (
+        <TouchJoystick onChange={handleJoystickChange} />
+      ) : (
+        <div className="pointer-events-none fixed bottom-4 left-4 z-10 rounded-md border border-sky-400/25 bg-[rgba(5,11,22,0.82)] px-3 py-1.5 text-[11px] text-sky-300/80 backdrop-blur-md">
+          Drag to orbit &bull; Scroll to zoom &bull; WASD / Q / E to fly (Shift boost)
+        </div>
+      )}
     </>
   );
 }

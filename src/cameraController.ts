@@ -38,6 +38,7 @@ export class FlythroughCameraController {
   private onModeChange?: (mode: CameraMode) => void;
 
   private readonly pressedKeys = new Set<string>();
+  private readonly joystickInput = { x: 0, y: 0, altitude: 0 };
   private readonly desiredPos = new THREE.Vector3();
   private readonly desiredLookAt = new THREE.Vector3();
   private readonly smoothedLookAt = new THREE.Vector3();
@@ -245,6 +246,21 @@ export class FlythroughCameraController {
     return Math.max(0, this.camera.position.y);
   }
 
+  public setJoystickInput(x: number, y: number, altitude = 0): void {
+    this.joystickInput.x = THREE.MathUtils.clamp(x, -1, 1);
+    this.joystickInput.y = THREE.MathUtils.clamp(y, -1, 1);
+    this.joystickInput.altitude = THREE.MathUtils.clamp(altitude, -1, 1);
+
+    if (
+      (Math.abs(this.joystickInput.x) > 0.01 ||
+        Math.abs(this.joystickInput.y) > 0.01 ||
+        Math.abs(this.joystickInput.altitude) > 0.01) &&
+      this.mode === 'flythrough'
+    ) {
+      this.setMode('orbit');
+    }
+  }
+
   public update(dt: number): void {
     const safeDt = Math.min(Math.max(dt, 0.001), 0.1);
 
@@ -312,7 +328,12 @@ export class FlythroughCameraController {
   }
 
   private applyFreeFlightKeys(dt: number): void {
-    if (this.pressedKeys.size === 0) return;
+    const hasJoystick =
+      Math.abs(this.joystickInput.x) > 0.01 ||
+      Math.abs(this.joystickInput.y) > 0.01 ||
+      Math.abs(this.joystickInput.altitude) > 0.01;
+
+    if (this.pressedKeys.size === 0 && !hasJoystick) return;
 
     const altitude = Math.max(30, this.camera.position.y);
     const boost =
@@ -353,8 +374,16 @@ export class FlythroughCameraController {
       this.moveDelta.y -= 1;
     }
 
-    if (this.moveDelta.lengthSq() > 0) {
-      this.moveDelta.normalize().multiplyScalar(speed * dt);
+    if (hasJoystick) {
+      this.moveDelta.addScaledVector(this.rightVec, this.joystickInput.x);
+      this.moveDelta.addScaledVector(this.forwardVec, this.joystickInput.y);
+      this.moveDelta.y += this.joystickInput.altitude;
+    }
+
+    const len = this.moveDelta.length();
+    if (len > 0) {
+      const clampedScale = Math.min(1, len);
+      this.moveDelta.divideScalar(len).multiplyScalar(speed * clampedScale * dt);
       this.camera.position.add(this.moveDelta);
       this.controls.target.add(this.moveDelta);
     }

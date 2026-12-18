@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 :root {
   color-scheme: dark;
   --hud-bg: rgba(5, 11, 22, 0.86);
@@ -14,22 +16,19 @@
   --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html,
-body,
-#viewport {
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
-  background: #060d18;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  color: var(--hud-text);
-  -webkit-font-smoothing: antialiased;
+@layer base {
+  html,
+  body,
+  #root,
+  #viewport {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #060d18;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--hud-text);
+    -webkit-font-smoothing: antialiased;
+  }
 }
 
 #viewport canvas {
@@ -169,437 +168,12 @@ body,
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
 }
 
-/* Top HUD Bar */
-.hud-bar {
-  position: fixed;
-  top: 18px;
-  left: 18px;
-  right: 18px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  pointer-events: none;
-  z-index: 10;
+/* Jarvis Dialog Accent Effects */
+.jarvis-dialog-panel {
+  animation: jarvisReveal 280ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.hud-panel {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  padding: 8px 14px;
-  background: var(--hud-bg);
-  border: 1px solid var(--hud-border);
-  border-radius: 8px;
-  backdrop-filter: blur(16px);
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
-  pointer-events: auto;
-}
-
-.hud-title {
-  font-family: var(--mono);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  color: var(--accent-bright);
-  padding-right: 12px;
-  margin-right: 2px;
-  border-right: 1px solid var(--hud-border);
-  white-space: nowrap;
-}
-
-/* Custom Sleek Dropdowns */
-.hud-select {
-  appearance: none;
-  -webkit-appearance: none;
-  height: 34px;
-  min-width: 158px;
-  padding: 0 34px 0 12px;
-  background-color: var(--hud-surface);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%237dd3fc' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 11px center;
-  background-size: 12px;
-  color: var(--hud-text);
-  border: 1px solid var(--hud-border);
-  border-radius: 6px;
-  font-size: 13px;
-  font-weight: 500;
-  line-height: 1;
-  cursor: pointer;
-  outline: none;
-  transition: border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
-}
-
-.hud-select:hover {
-  border-color: var(--hud-border-strong);
-  background-color: rgba(20, 40, 68, 0.85);
-}
-
-.hud-select:focus-visible {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.25);
-}
-
-.hud-select optgroup {
-  background: #050d1a;
-  color: var(--accent-bright);
-  font-weight: 700;
-  font-style: normal;
-}
-
-.hud-select option {
-  background: #071120;
-  color: #eef7ff;
-  font-weight: 500;
-  padding: 8px;
-}
-
-/* HUD Action Buttons */
-.hud-btn {
-  height: 34px;
-  padding: 0 14px;
-  background: var(--hud-surface);
-  color: var(--hud-text);
-  border: 1px solid var(--hud-border);
-  border-radius: 6px;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  cursor: pointer;
-  outline: none;
-  transition: background 150ms ease, border-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
-}
-
-.hud-btn:hover:not(:disabled) {
-  border-color: var(--hud-border-strong);
-  background: rgba(56, 189, 248, 0.16);
-}
-
-.hud-btn:focus-visible {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.28);
-}
-
-.hud-btn.active {
-  background: var(--accent);
-  color: var(--accent-text);
-  border-color: var(--accent);
-  box-shadow: 0 0 14px var(--accent-glow);
-}
-
-.hud-btn:disabled {
-  opacity: 0.4;
-  cursor: not-allowed;
-}
-
-.hud-metrics {
-  font-family: var(--mono);
-  font-size: 11px;
-  letter-spacing: 0.06em;
-  color: var(--hud-muted);
-  display: flex;
-  gap: 16px;
-  padding: 9px 14px;
-  font-variant-numeric: tabular-nums;
-}
-
-.hud-metrics strong {
-  color: var(--hud-text);
-  font-weight: 600;
-  margin-left: 4px;
-}
-
-.status-banner {
-  position: fixed;
-  top: 78px;
-  left: 50%;
-  transform: translateX(-50%);
-  max-width: min(640px, calc(100vw - 36px));
-  padding: 10px 18px;
-  border-radius: 8px;
-  background: var(--warn-bg);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  color: #fff;
-  font-size: 13px;
-  text-align: center;
-  backdrop-filter: blur(10px);
-  z-index: 20;
-}
-
-/* Jarvis Animated Transit & Loading HUD */
-.transit-loader {
-  position: fixed;
-  bottom: 66px;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  min-width: min(360px, calc(100vw - 36px));
-  max-width: min(460px, calc(100vw - 36px));
-  padding: 14px 18px;
-  background: linear-gradient(180deg, rgba(4, 11, 22, 0.9) 0%, rgba(5, 14, 28, 0.86) 100%);
-  border: 1px solid rgba(56, 189, 248, 0.36);
-  border-radius: 4px;
-  backdrop-filter: blur(18px);
-  box-shadow:
-    0 12px 36px rgba(0, 0, 0, 0.48),
-    0 0 22px rgba(14, 165, 233, 0.2);
-  z-index: 18;
-  opacity: 1;
-  filter: blur(0);
-  transition: opacity 220ms ease, filter 220ms ease, transform 220ms ease;
-}
-
-.transit-loader[hidden] {
-  display: none;
-}
-
-.transit-loader.is-hiding {
-  opacity: 0;
-  filter: blur(8px);
-  transform: translateX(-50%) translateY(6px) scale(0.96);
-  pointer-events: none;
-}
-
-.transit-rings {
-  position: relative;
-  width: 42px;
-  height: 42px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-}
-
-.ring-outer,
-.ring-inner {
-  position: absolute;
-  border-radius: 50%;
-  border: 2px solid transparent;
-}
-
-.ring-outer {
-  inset: 0;
-  border-top-color: var(--accent-bright);
-  border-right-color: rgba(56, 189, 248, 0.35);
-  animation: spinClockwise 1.2s linear infinite;
-}
-
-.ring-inner {
-  inset: 7px;
-  border-bottom-color: var(--accent);
-  border-left-color: rgba(125, 211, 252, 0.45);
-  animation: spinCounter 0.9s linear infinite;
-}
-
-.ring-core {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent-bright);
-  box-shadow: 0 0 12px var(--accent);
-  animation: jarvisPulse 1.4s ease-in-out infinite;
-}
-
-@keyframes spinClockwise {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@keyframes spinCounter {
-  to {
-    transform: rotate(-360deg);
-  }
-}
-
-.transit-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  flex: 1;
-  min-width: 0;
-}
-
-.transit-phase {
-  font-family: var(--mono);
-  font-size: 9.5px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  color: var(--accent-bright);
-  text-transform: uppercase;
-}
-
-.transit-target {
-  font-size: 15px;
-  font-weight: 700;
-  color: #f4fbff;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.transit-detail {
-  font-family: var(--mono);
-  font-size: 11px;
-  color: var(--hud-muted);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.transit-bar {
-  margin-top: 5px;
-  height: 3px;
-  width: 100%;
-  background: rgba(56, 189, 248, 0.16);
-  border-radius: 999px;
-  overflow: hidden;
-}
-
-.transit-bar-fill {
-  height: 100%;
-  width: 35%;
-  background: linear-gradient(90deg, rgba(56, 189, 248, 0.25), var(--accent-bright));
-  border-radius: 999px;
-  animation: transitSweep 1.3s ease-in-out infinite;
-}
-
-@keyframes transitSweep {
-  0% {
-    transform: translateX(-100%);
-  }
-  100% {
-    transform: translateX(320%);
-  }
-}
-
-/* City Tour 10s Countdown HUD */
-.tour-timer {
-  position: fixed;
-  bottom: 66px;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  min-width: min(340px, calc(100vw - 36px));
-  padding: 10px 14px;
-  background: linear-gradient(180deg, rgba(4, 11, 22, 0.9) 0%, rgba(5, 14, 28, 0.86) 100%);
-  border: 1px solid rgba(56, 189, 248, 0.36);
-  border-radius: 6px;
-  backdrop-filter: blur(18px);
-  box-shadow:
-    0 12px 32px rgba(0, 0, 0, 0.45),
-    0 0 20px rgba(14, 165, 233, 0.16);
-  z-index: 16;
-  animation: jarvisReveal 240ms cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.tour-timer[hidden] {
-  display: none;
-}
-
-.tour-timer-ring {
-  position: relative;
-  width: 40px;
-  height: 40px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-}
-
-.tour-timer-ring svg {
-  width: 40px;
-  height: 40px;
-  transform: rotate(-90deg);
-}
-
-.tour-ring-track {
-  fill: none;
-  stroke: rgba(56, 189, 248, 0.18);
-  stroke-width: 3;
-}
-
-.tour-ring-progress {
-  fill: none;
-  stroke: var(--accent-bright);
-  stroke-width: 3;
-  stroke-linecap: round;
-  stroke-dasharray: 100.53;
-  stroke-dashoffset: 0;
-  filter: drop-shadow(0 0 5px rgba(56, 189, 248, 0.7));
-}
-
-.tour-timer-sec {
-  position: absolute;
-  font-family: var(--mono);
-  font-size: 13px;
-  font-weight: 700;
-  color: #f4fbff;
-  font-variant-numeric: tabular-nums;
-}
-
-.tour-timer-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  flex: 1;
-  min-width: 0;
-}
-
-.tour-timer-stop {
-  font-family: var(--mono);
-  font-size: 9.5px;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  color: var(--accent-bright);
-  text-transform: uppercase;
-}
-
-.tour-timer-next {
-  font-size: 13px;
-  font-weight: 600;
-  color: #f4fbff;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.tour-skip-btn {
-  height: 30px;
-  padding: 0 11px;
-  font-size: 11.5px;
-  flex-shrink: 0;
-}
-
-/* Futuristic Jarvis Holographic Landmark Dialog */
-.jarvis-dialog {
-  position: fixed;
-  top: 78px;
-  right: 18px;
-  left: auto;
-  bottom: auto;
-  margin: 0;
-  width: min(370px, calc(100vw - 36px));
-  padding: 20px 22px 18px;
-  color: var(--hud-text);
-  background:
-    radial-gradient(circle at 100% 0%, rgba(56, 189, 248, 0.16), transparent 55%),
-    linear-gradient(180deg, rgba(4, 11, 22, 0.92) 0%, rgba(5, 13, 26, 0.88) 100%);
-  border: 1px solid rgba(56, 189, 248, 0.24);
-  border-radius: 2px;
-  backdrop-filter: blur(20px);
-  box-shadow:
-    0 16px 44px rgba(0, 0, 0, 0.52),
-    0 0 24px rgba(14, 165, 233, 0.16);
-  z-index: 15;
-}
-
-.jarvis-dialog::before {
+.jarvis-dialog-panel::before {
   content: '';
   position: absolute;
   top: 0;
@@ -615,35 +189,6 @@ body,
   pointer-events: none;
 }
 
-.jarvis-dialog[open] {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  animation: jarvisReveal 320ms cubic-bezier(0.16, 1, 0.3, 1);
-  transition: opacity 220ms ease, filter 220ms ease, transform 220ms ease;
-}
-
-.jarvis-dialog.is-closing {
-  opacity: 0;
-  filter: blur(10px);
-  transform: translateY(-6px) scale(0.95);
-  pointer-events: none;
-}
-
-@keyframes jarvisReveal {
-  from {
-    opacity: 0;
-    filter: blur(10px);
-    transform: translateY(-8px) scale(0.95);
-  }
-  to {
-    opacity: 1;
-    filter: blur(0);
-    transform: translateY(0) scale(1);
-  }
-}
-
-/* Crisp corner brackets cleanly aligned to sharp 2px corners (zero overlap) */
 .jarvis-corner {
   position: absolute;
   width: 11px;
@@ -677,31 +222,17 @@ body,
   border-width: 0 2px 2px 0;
 }
 
-.jarvis-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-.jarvis-status {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-family: var(--mono);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  color: var(--accent-bright);
-}
-
-.jarvis-pulse {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 10px var(--accent);
-  animation: jarvisPulse 2s ease-in-out infinite;
+@keyframes jarvisReveal {
+  from {
+    opacity: 0;
+    filter: blur(8px);
+    transform: translateY(-6px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0) scale(1);
+  }
 }
 
 @keyframes jarvisPulse {
@@ -716,173 +247,98 @@ body,
   }
 }
 
-.jarvis-close {
-  width: 28px;
-  height: 28px;
-  display: grid;
-  place-items: center;
-  border-radius: 4px;
-  border: 1px solid rgba(56, 189, 248, 0.28);
-  background: rgba(56, 189, 248, 0.08);
-  color: var(--accent-bright);
-  font-size: 17px;
-  line-height: 1;
-  cursor: pointer;
-  outline: none;
-  transition: background 150ms ease, border-color 150ms ease, color 150ms ease;
+.jarvis-pulse {
+  animation: jarvisPulse 2s ease-in-out infinite;
 }
 
-.jarvis-close:hover {
-  background: rgba(56, 189, 248, 0.24);
-  border-color: var(--accent);
-  color: #fff;
+@keyframes spinClockwise {
+  to {
+    transform: rotate(360deg);
+  }
 }
 
-.jarvis-close:focus-visible {
-  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.35);
+@keyframes spinCounter {
+  to {
+    transform: rotate(-360deg);
+  }
 }
 
-.jarvis-title-row {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 6px;
+@keyframes transitSweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(320%);
+  }
 }
 
-.jarvis-title {
-  font-size: 20px;
-  font-weight: 700;
-  letter-spacing: 0.01em;
-  line-height: 1.2;
-  color: #f4fbff;
+.ring-outer {
+  animation: spinClockwise 1.2s linear infinite;
 }
 
-.jarvis-chip {
-  font-family: var(--mono);
-  font-size: 10px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  padding: 3px 8px;
-  border-radius: 3px;
-  background: rgba(56, 189, 248, 0.14);
-  color: var(--accent-bright);
+.ring-inner {
+  animation: spinCounter 0.9s linear infinite;
 }
 
-.jarvis-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
+.transit-bar-fill {
+  animation: transitSweep 1.3s ease-in-out infinite;
 }
 
-.jarvis-stat {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  padding: 8px 10px;
-  background: rgba(56, 189, 248, 0.06);
-  border-left: 2px solid rgba(56, 189, 248, 0.6);
+/* Holographic Jarvis Orb Animations */
+.jarvis-orb-glow {
+  background: radial-gradient(
+    circle,
+    rgba(46, 242, 201, 0.32) 0%,
+    rgba(56, 189, 248, 0.14) 48%,
+    transparent 74%
+  );
+  animation: jarvisOrbBreathe 3.2s ease-in-out infinite;
 }
 
-.jarvis-stat-wide {
-  grid-column: span 2;
+.jarvis-orb-cw-slow {
+  animation: spinClockwise 18s linear infinite;
 }
 
-.jarvis-stat-label {
-  font-family: var(--mono);
-  font-size: 9px;
-  letter-spacing: 0.14em;
-  color: var(--hud-muted);
+.jarvis-orb-ccw-med {
+  animation: spinCounter 13s linear infinite;
 }
 
-.jarvis-stat-value {
-  font-family: var(--mono);
-  font-size: 13px;
-  font-weight: 600;
-  color: #f4fbff;
-  font-variant-numeric: tabular-nums;
+.jarvis-orb-cw-med {
+  animation: spinClockwise 9.5s linear infinite;
 }
 
-.jarvis-summary {
-  font-size: 13px;
-  line-height: 1.55;
-  color: #d4e9f9;
+.jarvis-orb-ccw-fast {
+  animation: spinCounter 6.5s linear infinite;
 }
 
-.jarvis-facts-section {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  padding-top: 12px;
-  border-top: 1px solid rgba(56, 189, 248, 0.18);
+.jarvis-orb-core {
+  animation: jarvisOrbBreathe 2.4s ease-in-out infinite;
 }
 
-.jarvis-section-label {
-  font-family: var(--mono);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  color: var(--accent-bright);
+.jarvis-orb-glint {
+  animation: jarvisPulse 1.9s ease-in-out infinite;
 }
 
-.jarvis-facts {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+@keyframes jarvisOrbBreathe {
+  0%,
+  100% {
+    opacity: 0.92;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.07);
+  }
 }
 
-.jarvis-facts li {
-  position: relative;
-  padding-left: 16px;
-  font-size: 12.5px;
-  line-height: 1.5;
-  color: #b9d7ee;
-}
-
-.jarvis-facts li::before {
-  content: '▸';
-  position: absolute;
-  left: 0;
-  color: var(--accent);
-}
-
-/* Bottom Overlays */
-.controls-hint {
-  position: fixed;
-  bottom: 18px;
-  left: 18px;
-  padding: 7px 12px;
-  background: var(--hud-bg);
-  border: 1px solid var(--hud-border);
-  border-radius: 6px;
-  font-size: 11px;
-  color: var(--hud-muted);
-  backdrop-filter: blur(12px);
-  z-index: 10;
-}
-
-.attribution-badge {
-  position: fixed;
-  bottom: 18px;
-  right: 18px;
-  max-width: min(560px, calc(100vw - 36px));
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 7px 12px;
-  background: var(--hud-bg);
-  border: 1px solid var(--hud-border);
-  border-radius: 6px;
-  font-size: 11px;
-  line-height: 1.35;
-  color: var(--hud-muted);
-  backdrop-filter: blur(12px);
-  z-index: 10;
-}
-
-.attribution-badge img {
-  height: 16px;
-  width: auto;
-  flex-shrink: 0;
+@media (prefers-reduced-motion: reduce) {
+  .jarvis-orb-glow,
+  .jarvis-orb-cw-slow,
+  .jarvis-orb-ccw-med,
+  .jarvis-orb-cw-med,
+  .jarvis-orb-ccw-fast,
+  .jarvis-orb-core,
+  .jarvis-orb-glint {
+    animation: none;
+  }
 }

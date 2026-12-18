@@ -1,5 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
 import { defineConfig, type Plugin } from 'vite';
 
 const CITIES_DIR = path.resolve(__dirname, 'data/cities');
@@ -101,7 +103,12 @@ function cityDataPlugin(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [cityDataPlugin()],
+  plugins: [react(), tailwindcss(), cityDataPlugin()],
+  resolve: {
+    alias: {
+      '@': path.resolve(__dirname, './src'),
+    },
+  },
   server: {
     port: 5173,
     open: false,

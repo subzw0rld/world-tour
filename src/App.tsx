@@ -1,13 +1,15 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { LandingPage } from '@/components/LandingPage';
 import { WorldTourView } from '@/components/WorldTourView';
 
 export function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Navigate to="/city/paris" replace />} />
+        <Route path="/" element={<LandingPage />} />
         <Route path="/city/:cityId" element={<WorldTourView />} />
-        <Route path="*" element={<Navigate to="/city/paris" replace />} />
+        <Route path="/city/:cityId/:landmarkId" element={<WorldTourView />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
   );

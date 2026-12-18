@@ -143,6 +143,114 @@
         "Its twin bascules still lift roughly 800 times a year for river traffic.",
         "High-level pedestrian walkways include glass floor panels 42 meters above the water."
       ]
+    },
+    {
+      "id": "london-bridge",
+      "name": "London Bridge",
+      "category": "Bridge",
+      "yearBuilt": 1973,
+      "heightMeters": 15,
+      "lat": 51.5079,
+      "lon": -0.0877,
+      "altitude": 10,
+      "orbitRadius": 380,
+      "orbitAltitude": 190,
+      "lookAtHeight": 25,
+      "summary": "Historic Thames crossing linking the City of London and Southwark on a site bridged since Roman times.",
+      "funFacts": [
+        "The current prestressed concrete box-girder bridge opened in 1973, replacing an 1831 granite bridge relocated to Lake Havasu City, Arizona.",
+        "For over 600 years, medieval Old London Bridge was lined with houses and shops."
+      ]
+    },
+    {
+      "id": "oxford-street",
+      "name": "Oxford Street",
+      "category": "Shopping Thoroughfare",
+      "yearBuilt": 1782,
+      "heightMeters": 28,
+      "lat": 51.5152,
+      "lon": -0.1419,
+      "altitude": 25,
+      "orbitRadius": 420,
+      "orbitAltitude": 210,
+      "lookAtHeight": 35,
+      "summary": "Europe's busiest shopping street stretching 1.9 km through the West End, centered on the iconic Oxford Circus intersection.",
+      "funFacts": [
+        "Follows the route of the ancient Roman road Via Trinobantina connecting Essex and Hampshire.",
+        "Home to roughly 300 shops and attracts over half a million visitors on peak days."
+      ]
+    },
+    {
+      "id": "hyde-park",
+      "name": "Hyde Park",
+      "category": "Royal Park",
+      "yearBuilt": 1536,
+      "heightMeters": 25,
+      "lat": 51.5073,
+      "lon": -0.1657,
+      "altitude": 25,
+      "orbitRadius": 580,
+      "orbitAltitude": 270,
+      "lookAtHeight": 30,
+      "summary": "Expansive Grade I-listed Royal Park in central London famous for the Serpentine lake, Speakers' Corner, and open meadows.",
+      "funFacts": [
+        "Covers 350 acres and was originally acquired by Henry VIII in 1536 as a royal hunting ground.",
+        "Hosted the Great Exhibition of 1851 inside the famous Crystal Palace."
+      ]
+    },
+    {
+      "id": "buckingham-palace",
+      "name": "Buckingham Palace",
+      "category": "Royal Palace",
+      "yearBuilt": 1703,
+      "heightMeters": 24,
+      "lat": 51.5014,
+      "lon": -0.1419,
+      "altitude": 18,
+      "orbitRadius": 420,
+      "orbitAltitude": 200,
+      "lookAtHeight": 30,
+      "summary": "Official London residence and administrative headquarters of the British monarch, fronting the Victoria Memorial and The Mall.",
+      "funFacts": [
+        "Contains 775 rooms, including 19 State Rooms, 52 royal and guest bedrooms, and 78 bathrooms.",
+        "Its private 39-acre walled garden is the largest private garden in London."
+      ]
+    },
+    {
+      "id": "mi6-building",
+      "name": "MI6 Building (SIS)",
+      "category": "Government Headquarters",
+      "yearBuilt": 1994,
+      "heightMeters": 48,
+      "lat": 51.4873,
+      "lon": -0.1243,
+      "altitude": 12,
+      "orbitRadius": 360,
+      "orbitAltitude": 190,
+      "lookAtHeight": 40,
+      "summary": "Terry Farrell's postmodern stepped ziggurat at Vauxhall Cross housing the UK's Secret Intelligence Service beside the Thames.",
+      "funFacts": [
+        "Featured prominently in multiple James Bond films, including GoldenEye, The World Is Not Enough, and Skyfall.",
+        "Nicknamed 'Legoland' and 'Babylon-on-Thames' for its layered green-and-buff architectural silhouette."
+      ]
+    },
+    {
+      "id": "trafalgar-square",
+      "name": "Trafalgar Square",
+      "category": "Public Square",
+      "yearBuilt": 1844,
+      "heightMeters": 52,
+      "lat": 51.508,
+      "lon": -0.1281,
+      "altitude": 18,
+      "orbitRadius": 380,
+      "orbitAltitude": 195,
+      "lookAtHeight": 45,
+      "summary": "Grand civic square in Westminster framed by the National Gallery and centered on Nelson's Column guarded by four bronze lions.",
+      "funFacts": [
+        "Nelson's Column rises 52 meters high to commemorate Admiral Horatio Nelson's 1805 victory at the Battle of Trafalgar.",
+        "The square's Fourth Plinth showcases a rotating series of contemporary public art commissions."
+      ]
     }
   ]
 }

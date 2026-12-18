@@ -1,5 +1,5 @@
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { useNavigate, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router-dom';
 import * as THREE from 'three';
 import {
   fetchCityData,
@@ -36,7 +36,7 @@ import {
 const API_KEY = (import.meta.env.VITE_GOOGLE_MAPS_API_KEY ?? '').trim();
 const DEFAULT_CITY_ID = 'paris';
 const TOUR_DWELL_SEC = 10;
-const CITY_TOUR_OPTION_VALUE = '__city_tour__';
+const CITY_TOUR_OPTION_VALUE = 'tour';
 const RING_CIRCUMFERENCE = 2 * Math.PI * 16;
 
 interface CityTourState {
@@ -78,7 +78,10 @@ function formatCoords(lat: number, lon: number, decimals = 3): string {
 }
 
 export function WorldTourView() {
-  const { cityId } = useParams<{ cityId: string }>();
+  const { cityId, landmarkId } = useParams<{
+    cityId: string;
+    landmarkId?: string;
+  }>();
   const navigate = useNavigate();
 
   const [manifestEntries, setManifestEntries] = useState<CityManifestEntry[]>([]);
@@ -121,6 +124,8 @@ export function WorldTourView() {
   const tilesManagerRef = useRef<TilesManager | null>(null);
   const landmarkHighlightRef = useRef<LandmarkHighlight | null>(null);
   const activeCityRef = useRef<CityPreset | null>(null);
+  const loadedCityIdRef = useRef<string | null>(null);
+  const loadedLandmarkIdRef = useRef<string | null>(null);
   const activeEcefToLocalRef = useRef<THREE.Matrix4>(new THREE.Matrix4());
   const loadRequestTokenRef = useRef(0);
   const loaderActiveRef = useRef(false);
@@ -450,12 +455,12 @@ export function WorldTourView() {
     };
   }, []);
 
-  // Load city whenever the URL route :cityId changes (supports bookmarks & refresh)
+  // Sync 3D scene & camera with URL route /city/:cityId/:landmarkId (supports bookmarks, refresh & back/forward)
   useEffect(() => {
     if (manifestEntries.length === 0) return;
 
-    const targetId = cityId ?? DEFAULT_CITY_ID;
-    const entry = manifestEntries.find((c) => c.id === targetId);
+    const targetCityId = cityId ?? DEFAULT_CITY_ID;
+    const entry = manifestEntries.find((c) => c.id === targetCityId);
     if (!entry) {
       const fallback =
         manifestEntries.find((c) => c.id === DEFAULT_CITY_ID) ??
@@ -463,6 +468,71 @@ export function WorldTourView() {
       if (fallback) {
         navigate(`/city/${fallback.id}`, { replace: true });
       }
+      return;
+    }
+
+    const flyWithinLoadedCity = (city: CityPreset): void => {
+      const controller = cameraControllerRef.current;
+      if (!controller) return;
+
+      if (landmarkId === CITY_TOUR_OPTION_VALUE) {
+        if (loadedLandmarkIdRef.current === CITY_TOUR_OPTION_VALUE && tourStateRef.current.active) {
+          return;
+        }
+        loadedLandmarkIdRef.current = CITY_TOUR_OPTION_VALUE;
+        setSelectedLandmarkId(CITY_TOUR_OPTION_VALUE);
+        document.title = `All Landmarks Tour — ${city.name}, ${city.country} | World Tour 3D`;
+        advanceCityTourTo(0);
+        return;
+      }
+
+      const targetLandmark =
+        city.landmarks.find((l) => l.id === landmarkId) ??
+        getFeaturedLandmark(city);
+
+      if (landmarkId !== targetLandmark.id) {
+        navigate(`/city/${city.id}/${targetLandmark.id}`, { replace: true });
+        return;
+      }
+
+      if (loadedLandmarkIdRef.current === targetLandmark.id) {
+        return;
+      }
+      loadedLandmarkIdRef.current = targetLandmark.id;
+
+      stopCityTour();
+      setDialogOpen(false);
+      setTourTimer((prev) => ({ ...prev, visible: false }));
+      landmarkHighlightRef.current?.clear();
+      setSelectedLandmarkId(targetLandmark.id);
+      setActiveLandmark(targetLandmark);
+      document.title = `${targetLandmark.name} — ${city.name}, ${city.country} | World Tour 3D`;
+
+      const requestId = ++loadRequestTokenRef.current;
+      showTransitLoader(
+        `${city.name.toUpperCase()} // IN TRANSIT`,
+        targetLandmark.name,
+        `Locking ${formatCoords(targetLandmark.lat, targetLandmark.lon)}`,
+      );
+
+      controller.flyToLandmark(targetLandmark, () => {
+        if (requestId === loadRequestTokenRef.current) {
+          hideTransitLoader();
+          highlightLandmark(targetLandmark);
+          openLandmarkDialog(targetLandmark, city.name);
+        }
+      });
+      setCameraMode(controller.getMode());
+      setPaused(controller.isPaused());
+    };
+
+    // Fast path: switching landmarks within the already-loaded city (no 3D tile reload)
+    if (
+      loadedCityIdRef.current === entry.id &&
+      activeCityRef.current &&
+      activeCityRef.current.id === entry.id
+    ) {
+      flyWithinLoadedCity(activeCityRef.current);
       return;
     }
 
@@ -482,8 +552,8 @@ export function WorldTourView() {
         if (requestId !== loadRequestTokenRef.current) return;
 
         activeCityRef.current = city;
+        loadedCityIdRef.current = city.id;
         setActiveCity(city);
-        document.title = `${city.name}, ${city.country} — World Tour 3D`;
 
         buildEcefToLocalYUpMatrix(
           city.lat,
@@ -491,7 +561,14 @@ export function WorldTourView() {
           city.altitude,
           activeEcefToLocalRef.current,
         );
-        const featured = getFeaturedLandmark(city);
+
+        const isTourRoute = landmarkId === CITY_TOUR_OPTION_VALUE;
+        const matchedLandmark = city.landmarks.find((l) => l.id === landmarkId);
+        const initialLandmark = matchedLandmark ?? getFeaturedLandmark(city);
+
+        if (!isTourRoute && landmarkId !== initialLandmark.id) {
+          navigate(`/city/${city.id}/${initialLandmark.id}`, { replace: true });
+        }
 
         if (!API_KEY) {
           setBannerMessage(
@@ -501,29 +578,43 @@ export function WorldTourView() {
           setBannerMessage(null);
         }
 
+        const controller = cameraControllerRef.current;
+        const tiles = tilesManagerRef.current;
+        tiles?.loadCity(city);
+
+        if (isTourRoute) {
+          loadedLandmarkIdRef.current = CITY_TOUR_OPTION_VALUE;
+          setSelectedLandmarkId(CITY_TOUR_OPTION_VALUE);
+          document.title = `All Landmarks Tour — ${city.name}, ${city.country} | World Tour 3D`;
+          if (controller) {
+            controller.setCity(city, city.landmarks[0]);
+          }
+          advanceCityTourTo(0);
+          return;
+        }
+
+        loadedLandmarkIdRef.current = initialLandmark.id;
+        document.title = `${initialLandmark.name} — ${city.name}, ${city.country} | World Tour 3D`;
         showTransitLoader(
           `${city.name.toUpperCase()} // APPROACHING`,
-          featured.name,
+          initialLandmark.name,
           'Streaming 3D tiles & calibrating ENU frame',
         );
 
-        setSelectedLandmarkId(featured.id);
-        setActiveLandmark(featured);
+        setSelectedLandmarkId(initialLandmark.id);
+        setActiveLandmark(initialLandmark);
 
-        const controller = cameraControllerRef.current;
-        const tiles = tilesManagerRef.current;
         if (controller) {
-          controller.setCity(city, featured, () => {
+          controller.setCity(city, initialLandmark, () => {
             if (requestId === loadRequestTokenRef.current) {
               hideTransitLoader();
-              highlightLandmark(featured);
-              openLandmarkDialog(featured, city.name);
+              highlightLandmark(initialLandmark);
+              openLandmarkDialog(initialLandmark, city.name);
             }
           });
           setCameraMode(controller.getMode());
           setPaused(controller.isPaused());
         }
-        tiles?.loadCity(city);
       })
       .catch((err: unknown) => {
         if (requestId !== loadRequestTokenRef.current) return;
@@ -534,8 +625,10 @@ export function WorldTourView() {
       });
   }, [
     cityId,
+    landmarkId,
     manifestEntries,
     navigate,
+    advanceCityTourTo,
     stopCityTour,
     showTransitLoader,
     hideTransitLoader,
@@ -551,42 +644,8 @@ export function WorldTourView() {
 
   const handleLandmarkChange = (nextLandmarkId: string) => {
     const city = activeCityRef.current;
-    const controller = cameraControllerRef.current;
-    if (!city || !controller) return;
-
-    setSelectedLandmarkId(nextLandmarkId);
-    setDialogOpen(false);
-    setTourTimer((prev) => ({ ...prev, visible: false }));
-    landmarkHighlightRef.current?.clear();
-
-    if (nextLandmarkId === CITY_TOUR_OPTION_VALUE) {
-      advanceCityTourTo(0);
-      return;
-    }
-
-    stopCityTour();
-    const landmark = city.landmarks.find((l) => l.id === nextLandmarkId);
-    if (!landmark) return;
-
-    const targetCityName = city.name;
-    const requestId = ++loadRequestTokenRef.current;
-    setActiveLandmark(landmark);
-
-    showTransitLoader(
-      `${targetCityName.toUpperCase()} // IN TRANSIT`,
-      landmark.name,
-      `Locking ${formatCoords(landmark.lat, landmark.lon)}`,
-    );
-
-    controller.flyToLandmark(landmark, () => {
-      if (requestId === loadRequestTokenRef.current) {
-        hideTransitLoader();
-        highlightLandmark(landmark);
-        openLandmarkDialog(landmark, targetCityName);
-      }
-    });
-    setCameraMode(controller.getMode());
-    setPaused(controller.isPaused());
+    if (!city || !nextLandmarkId) return;
+    navigate(`/city/${city.id}/${nextLandmarkId}`);
   };
 
   const handleModeChange = (mode: CameraMode) => {
@@ -649,9 +708,13 @@ export function WorldTourView() {
       {/* Top HUD Bar */}
       <header className="pointer-events-none fixed inset-x-[18px] top-[18px] z-10 flex flex-wrap items-center justify-between gap-3">
         <div className="pointer-events-auto flex flex-wrap items-center gap-2.5 rounded-lg border border-sky-400/30 bg-[rgba(5,11,22,0.86)] px-3.5 py-2 shadow-[0_8px_28px_rgba(0,0,0,0.35)] backdrop-blur-xl">
-          <span className="mr-0.5 whitespace-nowrap border-r border-sky-400/30 pr-3 font-mono text-[11px] font-bold tracking-[0.14em] text-sky-300">
+          <Link
+            to="/"
+            title="Back to all cities"
+            className="mr-0.5 whitespace-nowrap border-r border-sky-400/30 pr-3 font-mono text-[11px] font-bold tracking-[0.14em] text-sky-300 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400/60"
+          >
             WORLD TOUR // 3D
-          </span>
+          </Link>
 
           {/* Categorized City Select (shadcn/ui) */}
           <Select

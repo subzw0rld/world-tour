@@ -19,15 +19,22 @@
 @layer base {
   html,
   body,
-  #root,
-  #viewport {
+  #root {
     width: 100%;
-    height: 100%;
-    overflow: hidden;
+    min-height: 100%;
     background: #060d18;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     color: var(--hud-text);
     -webkit-font-smoothing: antialiased;
+  }
+
+  #viewport {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #060d18;
   }
 }
 

@@ -62,7 +62,7 @@
       "name": "London",
       "country": "United Kingdom",
       "featuredLandmarkId": "big-ben",
-      "landmarkCount": 4,
+      "landmarkCount": 10,
       "file": "/data/cities/london.json"
     },
     {
